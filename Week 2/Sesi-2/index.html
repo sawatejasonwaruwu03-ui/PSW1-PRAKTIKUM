@@ -1,49 +1,99 @@
+<!-- Menandakan dokumen menggunakan HTML5 -->
 <!doctype html>
+
+<!-- Elemen utama HTML dengan bahasa Indonesia -->
 <html lang="id">
 
 <head>
+  <!-- Mengatur karakter agar teks dan simbol tampil dengan benar -->
   <meta charset="UTF-8">
+
+  <!-- Memberikan deskripsi singkat tentang isi website -->
   <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
-  <title> Beranda | Komunitas Web Mahasiswa</title>
+
+  <!-- Menentukan judul yang tampil pada tab browser -->
+  <title>Beranda | Komunitas Web Mahasiswa</title>
 </head>
 
 <body>
 
+  <!-- Header merupakan bagian kepala halaman website -->
   <header>
+
+    <!-- Judul utama website -->
     <h1>Komunitas Web Mahasiswa</h1>
+
+    <!-- Kalimat deskripsi atau slogan komunitas -->
     <p>Belajar, berbagi, dan membangun situs bersama.</p>
 
+    <!-- Nav berisi kumpulan tautan navigasi -->
+    <!-- aria-label memberikan nama navigasi untuk teknologi pembaca layar -->
     <nav aria-label="Navigasi utama">
+
+      <!-- Ul membuat daftar tidak berurutan -->
       <ul>
-        <li><a href="#tentang.html">Tentang</a></li>
-        <li><a href="#kegiatan.html">Kegiatan</a></li>
-        <li><a href="#kontak.html">Kontak</a></li>
+
+        <!-- Li merupakan satu item dalam daftar -->
+        <!-- href="#tentang" menuju elemen yang memiliki id="tentang" -->
+        <li><a href="#tentang">Tentang</a></li>
+
+        <!-- Menu ini menuju bagian kegiatan pada halaman yang sama -->
+        <li><a href="#kegiatan">Kegiatan</a></li>
+
+        <!-- Menu ini menuju bagian kontak pada halaman yang sama -->
+        <li><a href="#kontak">Kontak</a></li>
+
       </ul>
     </nav>
   </header>
 
+  <!-- Main berisi konten utama website -->
   <main>
 
+    <!-- Section mengelompokkan konten tentang komunitas -->
+    <!-- id="tentang" menjadi penanda tujuan tautan navigasi -->
     <section id="tentang">
+
+      <!-- Judul bagian tentang komunitas -->
       <h2>Tentang Komunitas</h2>
+
+      <!-- Paragraf yang menjelaskan tujuan komunitas -->
       <p>Komunitas ini membantu mahasiswa belajar web.</p>
     </section>
 
+    <!-- Bagian yang menampilkan kegiatan terbaru -->
     <section id="kegiatan">
+
+      <!-- Judul bagian kegiatan -->
       <h2>Kegiatan Terbaru</h2>
 
+      <!-- Article digunakan untuk satu konten kegiatan yang berdiri sendiri -->
       <article>
+
+        <!-- Judul kegiatan pertama -->
         <h3>Lokakarya HTML Semantik</h3>
+
+        <!-- Penjelasan kegiatan pertama -->
         <p>Peserta mempelajari struktur halaman yang bermakna.</p>
       </article>
 
+      <!-- Article untuk kegiatan kedua -->
       <article>
+
+        <!-- Judul kegiatan kedua -->
         <h3>Pelatihan CSS Dasar</h3>
+
+        <!-- Penjelasan kegiatan kedua -->
         <p>Peserta mempelajari dasar-dasar styling pada website.</p>
       </article>
 
+      <!-- Article untuk kegiatan ketiga -->
       <article>
+
+        <!-- Judul kegiatan ketiga -->
         <h3>Praktik JavaScript</h3>
+
+        <!-- Penjelasan kegiatan ketiga -->
         <p>Peserta mempelajari dasar interaksi pada halaman web.</p>
       </article>
 
@@ -51,16 +101,27 @@
 
   </main>
 
+  <!-- Aside berisi informasi tambahan yang berkaitan dengan website -->
   <aside>
+
+    <!-- Judul informasi tambahan -->
     <h2>Informasi Tambahan</h2>
+
+    <!-- Informasi mengenai pendaftaran anggota -->
     <p>Pendaftaran anggota dibuka setiap semester.</p>
   </aside>
 
+  <!-- Footer merupakan bagian bawah website -->
+  <!-- id="kontak" menjadi tujuan tautan Kontak pada navigasi -->
   <footer id="kontak">
+
+    <!-- &copy; menampilkan simbol hak cipta © -->
     <p>&copy; 2026 Komunitas Web Mahasiswa.</p>
+
+    <!-- Address digunakan untuk informasi kontak -->
     <address>Email: web@example.ac.id</address>
   </footer>
 
+<!-- Menutup elemen body dan dokumen HTML -->
 </body>
-
 </html>

@@ -1,60 +1,109 @@
+<!-- Menandakan dokumen menggunakan HTML5 -->
 <!doctype html>
+
+<!-- Elemen utama HTML, menggunakan bahasa Indonesia -->
 <html lang="id">
 
 <head>
+    <!-- Mengatur karakter agar teks dan simbol tampil dengan benar -->
     <meta charset="UTF-8">
+
+    <!-- Membuat tampilan halaman menyesuaikan lebar layar perangkat,
+         termasuk laptop, tablet, dan HP -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Memberikan deskripsi tentang isi halaman kepada mesin pencari -->
     <meta name="description"
         content="Halaman kontak Komunitas Web Mahasiswa yang berisi alamat, email, dan jam layanan.">
 
+    <!-- Menentukan judul yang muncul pada tab browser -->
     <title>Kontak | Komunitas Web Mahasiswa</title>
 </head>
 
 <body>
 
+    <!-- Header berisi bagian kepala halaman -->
     <header>
+
+        <!-- Judul utama website -->
         <h1>Komunitas Web Mahasiswa</h1>
+
+        <!-- Slogan atau kalimat khas komunitas -->
         <p>Satu Atap,Beda Sikap,Sikat!</p>
 
+        <!-- Navigasi untuk berpindah antarhalaman -->
+        <!-- aria-label memberikan nama navigasi untuk teknologi pembaca layar -->
         <nav aria-label="Navigasi utama">
+
+            <!-- Tautan menuju halaman beranda -->
             <a href="index.html">Beranda</a>
+
+            <!-- Tautan menuju halaman kegiatan -->
             <a href="kegiatan.html">Kegiatan</a>
+
+            <!-- Tautan menuju halaman kontak -->
             <a href="kontak.html">Kontak</a>
         </nav>
     </header>
 
+    <!-- Main berisi konten utama halaman -->
     <main>
+
+        <!-- Section mengelompokkan informasi kontak dalam satu bagian -->
         <section>
+
+            <!-- Judul bagian kontak -->
             <h2>Kontak Kami</h2>
 
+            <!-- Subjudul untuk informasi alamat -->
             <h3>Alamat</h3>
+
+            <!-- Address digunakan untuk menampilkan informasi alamat kontak -->
             <address>
                 Komunitas Web Mahasiswa<br>
+                <!-- br membuat baris baru -->
                 Jl. Sitoluama No. 1<br>
                 Balige, Sumatera Utara<br>
                 Indonesia
             </address>
 
+            <!-- Subjudul untuk informasi email -->
             <h3>Email</h3>
+
             <p>
+                <!-- Teks pengantar sebelum alamat email -->
                 Email:
+
+                <!-- mailto membuat tautan yang dapat membuka aplikasi email -->
+                <!-- Alamat tujuan email adalah web@example.ac.id -->
+                <!-- Teks yang terlihat pada halaman adalah del@ac.id -->
                 <a href="mailto:web@example.ac.id">del@ac.id</a>
             </p>
 
+            <!-- Subjudul untuk jam layanan komunitas -->
             <h3>Jam Layanan</h3>
+
+            <!-- Ul membuat daftar tidak berurutan dengan tanda poin -->
             <ul>
+
+                <!-- Li merupakan satu item dalam daftar -->
                 <li>Senin–Jumat: 08.00–17.00 WIB</li>
+
                 <li>Sabtu: 08.00–12.00 WIB</li>
+
                 <li>Minggu: Tutup</li>
             </ul>
         </section>
     </main>
 
+    <!-- Footer merupakan bagian bawah halaman -->
     <footer>
+
+        <!-- &copy; menampilkan simbol hak cipta © -->
         <p>&copy; 2026 Komunitas Web Mahasiswa.</p>
     </footer>
 
+<!-- Menutup elemen utama HTML -->
 </body>
 
 </html>

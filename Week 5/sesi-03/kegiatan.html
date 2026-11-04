@@ -1,85 +1,168 @@
+
 <!DOCTYPE html>
+<!-- Menentukan bahwa dokumen menggunakan HTML5 -->
+
 <html lang="id">
+<!-- Menentukan bahasa utama halaman adalah Bahasa Indonesia -->
+
 <head>
+    <!-- Bagian head berisi informasi tentang halaman web -->
+
     <meta charset="UTF-8">
+    <!-- Mengatur encoding karakter agar huruf dan simbol tampil dengan benar -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat tentang isi website -->
+
     <title>Beranda | Komunitas Web Mahasiswa</title>
+    <!-- Menentukan judul yang muncul pada tab browser -->
 </head>
 
 <body>
+    <!-- Body berisi seluruh konten yang ditampilkan di halaman web -->
+
     <header>
+        <!-- Header merupakan bagian kepala halaman -->
+
         <h1>Kegiatan Komunitas</h1>
+        <!-- h1 digunakan sebagai judul utama halaman -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav mengelompokkan tautan navigasi.
+                 aria-label membantu pembaca layar mengenali navigasi -->
+
             <a href="index.html">Beranda</a>
+            <!-- Tautan untuk membuka halaman index.html -->
+
             <a href="kegiatan.html" aria-current="page">Kegiatan</a>
+            <!-- Tautan menuju halaman kegiatan.html.
+                 aria-current="page" menandai bahwa ini halaman yang sedang dibuka -->
         </nav>
     </header>
 
     <main>
+        <!-- Main berisi konten utama halaman -->
+
         <h2 id="jadwal">Jadwal Kegiatan</h2>
+        <!-- h2 adalah judul bagian.
+             id="jadwal" menjadi penanda yang dapat dituju menggunakan tautan #jadwal -->
 
         <p>
             <a href="#jadwal">Lihat jadwal</a>
+            <!-- Tautan internal untuk menuju elemen dengan id="jadwal" -->
         </p>
 
         <p>
             <a href="https://www.del.ac.id/">Situs IT Del</a>
+            <!-- Tautan eksternal untuk membuka situs resmi IT Del -->
         </p>
 
         <p>
             <a href="mailto:web@example.ac.id">Kirim email</a>
+            <!-- mailto: membuat tautan untuk mengirim email melalui aplikasi email -->
         </p>
 
         <p>
             <a href="tel:+62632601231">Hubungi sekretariat</a>
+            <!-- tel: membuat tautan panggilan telepon pada perangkat yang mendukungnya -->
         </p>
 
-        
+        <!-- Tabel digunakan untuk menyajikan jadwal kegiatan dalam baris dan kolom -->
 
         <table>
+            <!-- Membuat tabel jadwal kegiatan -->
+
             <caption>Jadwal Kegiatan September 2026</caption>
+            <!-- caption memberikan judul atau keterangan untuk tabel -->
 
             <thead>
+                <!-- thead berisi baris judul kolom tabel -->
+
                 <tr>
+                    <!-- tr berarti table row atau baris tabel -->
+
                     <th scope="col">Tanggal</th>
+                    <!-- th membuat sel judul kolom.
+                         scope="col" menandakan judul untuk kolom Tanggal -->
+
                     <th scope="col">Kegiatan</th>
+                    <!-- Judul kolom Kegiatan -->
+
                     <th scope="col">Tempat</th>
+                    <!-- Judul kolom Tempat -->
                 </tr>
             </thead>
 
             <tbody>
+                <!-- tbody berisi data utama tabel -->
+
                 <tr>
+                    <!-- Baris pertama data kegiatan -->
+
                     <td>18 September 2026</td>
+                    <!-- td adalah sel data yang berisi tanggal kegiatan -->
+
                     <td>Lokakarya HTML</td>
+                    <!-- Nama kegiatan -->
+
                     <td>Laboratorium</td>
+                    <!-- Lokasi kegiatan -->
                 </tr>
 
                 <tr>
+                    <!-- Baris kedua data kegiatan -->
+
                     <td>17 September 2026</td>
+                    <!-- Tanggal kegiatan -->
+
                     <td>Latihan Arak-arakan</td>
+                    <!-- Nama kegiatan -->
+
                     <td>Lapangan Napitupulu</td>
+                    <!-- Lokasi kegiatan -->
                 </tr>
 
                 <tr>
+                    <!-- Baris ketiga data kegiatan -->
+
                     <td>18 September 2026</td>
+                    <!-- Tanggal kegiatan -->
+
                     <td>Gladi Kotor Inagurasi</td>
+                    <!-- Nama kegiatan -->
+
                     <td>Gedung Serba Guna</td>
+                    <!-- Lokasi kegiatan -->
                 </tr>
 
                 <tr>
+                    <!-- Baris keempat data kegiatan -->
+
                     <td>19 September 2026</td>
+                    <!-- Tanggal kegiatan -->
+
                     <td>Latihan Nyanyi</td>
+                    <!-- Nama kegiatan -->
+
                     <td>Asrama Louis Pasteur</td>
+                    <!-- Lokasi kegiatan -->
                 </tr>
 
                 <tr>
+                    <!-- Baris kelima data kegiatan -->
+
                     <td>20 September 2026</td>
+                    <!-- Tanggal kegiatan -->
+
                     <td>Ibadah</td>
+                    <!-- Nama kegiatan -->
+
                     <td>Auditorium</td>
+                    <!-- Lokasi kegiatan -->
                 </tr>
             </tbody>
         </table>
     </main>
 </body>
 </html>
+<!-- Menutup seluruh dokumen HTML -->

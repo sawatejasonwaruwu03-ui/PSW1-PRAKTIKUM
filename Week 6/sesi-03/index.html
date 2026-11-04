@@ -1,130 +1,255 @@
+
 <!doctype html>
+<!-- Menyatakan bahwa dokumen menggunakan HTML5. -->
+
 <html lang="id">
+<!-- Menentukan bahasa utama halaman adalah Bahasa Indonesia. -->
 
 <head>
+    <!-- Bagian head berisi informasi tentang halaman web. -->
+
     <meta charset="UTF-8">
+    <!-- Mendukung karakter khusus, termasuk huruf dan simbol Bahasa Indonesia. -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Membuat tampilan menyesuaikan lebar layar perangkat, termasuk HP. -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat tentang halaman untuk mesin pencari. -->
 
     <title>Beranda | Komunitas Web Mahasiswa</title>
+    <!-- Judul halaman yang tampil pada tab browser. -->
 
     <link rel="stylesheet" href="style.css">
+    <!-- Menghubungkan halaman HTML dengan file CSS bernama style.css. -->
 </head>
 
 <body>
+    <!-- Semua konten yang terlihat di halaman web diletakkan di dalam body. -->
 
     <header>
-        <h1>Komunitas Web Mahasiswa</h1>
-        <p>Belajar, berbagi, dan membangun situs bersama.</p>
+        <!-- Header merupakan bagian kepala halaman web. -->
 
+        <h1>Komunitas Web Mahasiswa</h1>
+        <!-- h1 adalah judul utama halaman. -->
+
+        <p>Belajar, berbagi, dan membangun situs bersama.</p>
+        <!-- Paragraf berisi slogan komunitas. -->
 
         <section>
-            <img src="GMB1.png" alt="Foto kegiatan mahasiswa" width="150" height="200">
+            <!-- Section mengelompokkan konten yang saling berkaitan. -->
+
+            <img src="GMB1.png"
+                 alt="Foto kegiatan mahasiswa"
+                 width="150"
+                 height="200">
+            <!-- Menampilkan gambar GMB1.png.
+                 alt memberi deskripsi jika gambar tidak tampil
+                 dan membantu pengguna pembaca layar.
+                 width dan height menentukan ukuran gambar. -->
         </section>
 
-
-
         <nav aria-label="Navigasi utama">
+            <!-- nav menampung tautan navigasi utama.
+                 aria-label memberi nama navigasi untuk teknologi bantu. -->
+
             <ul class="nav-list">
+                <!-- ul membuat daftar yang tidak berurutan.
+                     class nav-list dapat diberi gaya melalui CSS. -->
+
                 <li><a href="#tentang">Tentang</a></li>
+                <!-- Mengarah ke elemen yang memiliki id="tentang". -->
+
                 <li><a href="#kegiatan">Kegiatan</a></li>
+                <!-- Mengarah ke elemen yang memiliki id="kegiatan". -->
+
                 <li><a href="#kontak">Kontak</a></li>
+                <!-- Mengarah ke elemen yang memiliki id="kontak". -->
+
             </ul>
         </nav>
     </header>
 
     <main>
-
-
+        <!-- main berisi konten utama halaman web. -->
 
         <section id="tentang">
-            <h2>Tentang Komunitas</h2>
-            <p>Komunitas ini membantu mahasiswa belajar web.</p>
-            <section>
+            <!-- id="tentang" menjadi tujuan tautan #tentang. -->
 
-                <img src="LOGO-640.png" srcset="
-            LOGO-320.png 320w,
-            LOGO-640.png 640w
-            " sizes="(max-width: 320px) 320px, 640px" width="150" height="200" alt="Logo Saya">
+            <h2>Tentang Komunitas</h2>
+            <!-- h2 adalah judul bagian di bawah judul utama. -->
+
+            <p>Komunitas ini membantu mahasiswa belajar web.</p>
+            <!-- Menjelaskan tujuan komunitas. -->
+
+            <section>
+                <!-- Bagian untuk menampilkan logo dan sumber gambar. -->
+
+                <img
+                    src="LOGO-640.png"
+                    srcset="
+                        LOGO-320.png 320w,
+                        LOGO-640.png 640w
+                    "
+                    sizes="(max-width: 320px) 320px, 640px"
+                    width="150"
+                    height="200"
+                    alt="Logo Saya">
+                <!-- src adalah gambar utama.
+                     srcset menyediakan pilihan gambar dengan ukuran berbeda.
+                     320w berarti gambar memiliki lebar intrinsik 320 piksel.
+                     640w berarti gambar memiliki lebar intrinsik 640 piksel.
+                     sizes memberi petunjuk ukuran tampilan gambar
+                     agar browser dapat memilih sumber yang sesuai.
+                     width dan height menentukan dimensi gambar.
+                     alt menjelaskan isi gambar. -->
 
                 <p>Sumber: Google.</p>
+                <!-- Menampilkan keterangan sumber gambar. -->
             </section>
-
         </section>
 
         <section id="kegiatan">
-            <h2>Kegiatan Mahasiswa</h2>
+            <!-- Bagian kegiatan dengan id untuk navigasi. -->
 
-            
+            <h2>Kegiatan Mahasiswa</h2>
+            <!-- Judul bagian kegiatan. -->
+
             <div class="card-wrap">
+                <!-- Wadah luar kartu kegiatan.
+                     class dapat digunakan untuk pengaturan tata letak di CSS. -->
+
                 <div class="catalog">
+                    <!-- Wadah kumpulan kartu kegiatan.
+                         CSS dapat mengatur kartu ini menggunakan Grid atau Flexbox. -->
 
                     <article class="card">
+                        <!-- article cocok untuk konten mandiri seperti kartu kegiatan. -->
+
                         <h3>Lokakarya HTML untuk Meningkatkan Kemampuan Membuat dan Mengembangkan Website</h3>
+                        <!-- Judul kegiatan pertama. -->
+
                         <p class="detail">Belajar struktur dasar HTML untuk membuat dan mengembangkan website.</p>
+                        <!-- Deskripsi kegiatan dengan class detail. -->
+
                         <a href="#kontak">Lihat Detail</a>
+                        <!-- Mengarahkan pengguna ke bagian kontak, bukan halaman detail khusus. -->
                     </article>
 
                     <article class="card">
                         <h3>Diskusi CSS</h3>
+                        <!-- Judul kegiatan kedua. -->
+
                         <p class="detail">Belajar mengatur tampilan website menggunakan CSS bersama dengan teman supaya
                             lebih memahami konsep desain web.</p>
+                        <!-- Penjelasan kegiatan diskusi CSS. -->
+
                         <a href="#kontak">Lihat Detail</a>
+                        <!-- Mengarah ke bagian kontak. -->
                     </article>
 
                     <article class="card">
                         <h3>Audit Web</h3>
+                        <!-- Judul kegiatan ketiga. -->
+
                         <p class="detail">Menguji kualitas, tampilan, dan aksesibilitas website.</p>
+                        <!-- Penjelasan kegiatan audit web. -->
+
                         <a href="#kontak">Lihat Detail</a>
+                        <!-- Mengarah ke bagian kontak. -->
                     </article>
 
                     <article class="card">
                         <h3>Proyek Kolaboratif</h3>
+                        <!-- Judul kegiatan keempat. -->
+
                         <p class="detail">Membangun situs bersama melalui kerja sama tim.</p>
+                        <!-- Penjelasan proyek kolaboratif. -->
+
                         <a href="#kontak">Lihat Detail</a>
+                        <!-- Mengarah ke bagian kontak. -->
                     </article>
 
                     <article class="card">
                         <h3>Tim Sukses</h3>
+                        <!-- Judul kegiatan kelima. -->
+
                         <p class="detail">Membangun tim yang solid dan sukses dalam proyek web.</p>
+                        <!-- Penjelasan tentang kerja sama tim. -->
+
                         <a href="#kontak">Lihat Detail</a>
+                        <!-- Mengarah ke bagian kontak. -->
                     </article>
 
                 </div>
             </div>
- 
         </section>
 
         <section>
+            <!-- Bagian untuk menerima catatan atau pesan dari pengguna. -->
+
             <h2>Catatan</h2>
+            <!-- Judul bagian formulir. -->
 
             <form class="catatan" id="formCatatan">
+                <!-- form mengelompokkan input dan tombol.
+                     id="formCatatan" memungkinkan JavaScript memilih formulir ini.
+                     class="catatan" digunakan untuk mengatur tampilannya melalui CSS. -->
+
                 <label for="pesan">Pesan singkat:</label>
-                <input type="text" id="pesan" name="pesan" placeholder="Tulis pesan..." required>
+                <!-- Label menjelaskan fungsi input.
+                     for="pesan" terhubung dengan input yang memiliki id="pesan". -->
+
+                <input
+                    type="text"
+                    id="pesan"
+                    name="pesan"
+                    placeholder="Tulis pesan..."
+                    required>
+                <!-- Membuat kolom teks.
+                     type="text" berarti pengguna memasukkan teks.
+                     id digunakan untuk menghubungkan label.
+                     name menjadi nama data input.
+                     placeholder menampilkan petunjuk di kolom.
+                     required membuat kolom wajib diisi sebelum formulir dikirim. -->
 
                 <button type="submit">Kirim</button>
+                <!-- Tombol untuk mengirim formulir. -->
 
                 <p id="pesanHasil" aria-live="polite"></p>
+                <!-- Tempat menampilkan hasil atau respons setelah pengguna mengirim pesan.
+                     aria-live="polite" membantu pembaca layar mengumumkan perubahan
+                     tanpa mengganggu pembacaan yang sedang berlangsung. -->
             </form>
         </section>
-
 
     </main>
 
     <aside>
+        <!-- aside berisi informasi tambahan yang berkaitan dengan halaman. -->
+
         <h2>Informasi Tambahan</h2>
+        <!-- Judul informasi tambahan. -->
+
         <p>Pendaftaran anggota dibuka setiap semester.</p>
+        <!-- Informasi tentang pendaftaran anggota. -->
     </aside>
 
     <footer id="kontak">
+        <!-- footer merupakan bagian penutup halaman.
+             id="kontak" menjadi tujuan tautan #kontak. -->
+
         <p>
             Kontak:
             <a href="mailto:kegiatan@example.com">kegiatan@example.com</a>
+            <!-- mailto: membuka aplikasi email untuk mengirim pesan
+                 ke alamat yang tercantum. -->
         </p>
     </footer>
 
     <script src="main.js"></script>
+    <!-- Menghubungkan file JavaScript eksternal.
+         File ini dapat menangani interaksi formulir dan menampilkan hasil pesan. -->
 
 </body>
-
 </html>

@@ -1,35 +1,72 @@
 
 <!doctype html>
+<!-- Menyatakan bahwa dokumen menggunakan HTML5. -->
+
 <html lang="id">
+<!-- Menentukan Bahasa Indonesia sebagai bahasa utama halaman. -->
 
 <head>
+    <!-- Berisi informasi dan pengaturan halaman web. -->
+
     <meta charset="UTF-8">
+    <!-- Mendukung karakter khusus dan simbol dalam teks. -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Membuat tampilan menyesuaikan lebar layar perangkat,
+         seperti komputer, tablet, dan HP. -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat tentang halaman,
+         yang dapat digunakan mesin pencari. -->
 
     <title>Beranda | Komunitas Web Mahasiswa</title>
+    <!-- Menentukan judul yang muncul pada tab browser. -->
 
     <link rel="stylesheet" href="css/style.css">
+    <!-- Menghubungkan HTML dengan file CSS di folder css,
+         sehingga tampilan dapat diatur menggunakan CSS. -->
 </head>
 
 <body>
+    <!-- Semua konten yang ditampilkan pada halaman berada di dalam body. -->
 
     <header>
+        <!-- Header merupakan bagian kepala halaman. -->
+
         <h1>Komunitas Web Mahasiswa</h1>
+        <!-- h1 adalah judul utama halaman web. -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav menampung tautan untuk berpindah halaman.
+                 aria-label memberi nama navigasi bagi teknologi bantu. -->
+
             <ul class="nav-list">
+                <!-- ul membuat daftar tanpa urutan angka.
+                     class="nav-list" digunakan untuk mengatur tampilannya melalui CSS. -->
+
                 <li><a href="index.html">Beranda</a></li>
+                <!-- li adalah item daftar.
+                     a membuat tautan menuju halaman index.html. -->
+
                 <li><a href="kegiatan.html">Kegiatan</a></li>
+                <!-- Membuka halaman kegiatan.html ketika diklik. -->
+
                 <li><a href="daftar.html">Daftar</a></li>
+                <!-- Membuka halaman daftar.html ketika diklik. -->
+
             </ul>
         </nav>
     </header>
 
     <main>
+        <!-- main menampung konten utama halaman. -->
 
         <section id="tentang">
+            <!-- section mengelompokkan konten tentang komunitas.
+                 id="tentang" dapat menjadi tujuan tautan #tentang. -->
+
             <h2>Tentang Komunitas</h2>
+            <!-- h2 adalah judul bagian tentang komunitas. -->
 
             <img
                 src="assets/Logo.jpg"
@@ -38,50 +75,96 @@
                 alt="Gambar komunitas mahasiswa belajar web"
                 class="responsive-img"
             >
+            <!-- img menampilkan gambar pada halaman.
+                 src menunjukkan lokasi gambar di folder assets.
+                 width dan height menentukan dimensi gambar dalam HTML.
+                 alt memberikan deskripsi gambar untuk pembaca layar
+                 atau ketika gambar gagal dimuat.
+                 class="responsive-img" memungkinkan gambar diberi
+                 aturan CSS khusus, misalnya agar responsif. -->
 
             <p>Komunitas ini membantu mahasiswa belajar web.</p>
+            <!-- p digunakan untuk menampilkan paragraf deskripsi. -->
+
         </section>
 
         <section id="kegiatan">
+            <!-- Bagian program komunitas dengan id="kegiatan".
+                 ID ini dapat digunakan sebagai tujuan tautan #kegiatan. -->
+
             <h2>Program Komunitas</h2>
+            <!-- Judul bagian yang berisi daftar program komunitas. -->
 
             <div class="card-wrap">
+                <!-- Wadah luar untuk kumpulan kartu.
+                     class ini juga dapat digunakan sebagai container
+                     jika CSS memakai container query. -->
+
                 <div class="catalog">
+                    <!-- Wadah yang menampung semua kartu program.
+                         CSS dapat menggunakan Grid untuk menyusun kartu. -->
 
                     <article class="card">
+                        <!-- article digunakan untuk konten mandiri,
+                             dalam hal ini satu kartu program. -->
+
                         <h3>Lokakarya HTML</h3>
+                        <!-- Judul program pertama. -->
+
                         <p class="detail">
                             Belajar struktur dasar HTML untuk membuat dan mengembangkan website.
                         </p>
+                        <!-- Deskripsi program.
+                             class="detail" memungkinkan pengaturan CSS khusus. -->
                     </article>
 
                     <article class="card">
+                        <!-- Kartu program kedua. -->
+
                         <h3>Diskusi CSS</h3>
+                        <!-- Judul program kedua. -->
+
                         <p class="detail">
                             Belajar mengatur tampilan website menggunakan CSS bersama teman
                             supaya lebih memahami konsep desain web.
                         </p>
+                        <!-- Menjelaskan kegiatan belajar CSS bersama teman. -->
                     </article>
 
                     <article class="card">
+                        <!-- Kartu program ketiga. -->
+
                         <h3>Audit Web</h3>
+                        <!-- Judul program ketiga. -->
+
                         <p class="detail">
                             Menguji kualitas, tampilan, dan aksesibilitas website.
                         </p>
+                        <!-- Menjelaskan tujuan audit web. -->
                     </article>
 
                     <article class="card">
+                        <!-- Kartu program keempat. -->
+
                         <h3>Proyek Kolaboratif</h3>
+                        <!-- Judul program keempat. -->
+
                         <p class="detail">
                             Membangun situs bersama melalui kerja sama tim.
                         </p>
+                        <!-- Menjelaskan kegiatan membuat situs secara berkelompok. -->
                     </article>
 
                     <article class="card">
+                        <!-- Kartu program kelima. -->
+
                         <h3>Tim Sukses</h3>
+                        <!-- Judul program kelima. -->
+
                         <p class="detail">
                             Membangun tim yang solid dan sukses dalam proyek web.
                         </p>
+                        <!-- Menjelaskan pentingnya kerja sama dalam proyek web. -->
                     </article>
 
                 </div>
@@ -91,7 +174,9 @@
     </main>
 
     <script src="main.js"></script>
+    <!-- Menghubungkan halaman dengan file JavaScript main.js.
+         JavaScript dapat digunakan untuk menambahkan interaksi,
+         misalnya validasi formulir atau respons terhadap klik pengguna. -->
 
 </body>
-
 </html>

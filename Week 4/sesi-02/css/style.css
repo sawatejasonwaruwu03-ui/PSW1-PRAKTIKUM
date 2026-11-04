@@ -1,49 +1,103 @@
+/* Mengatur tampilan seluruh halaman website */
 body {
+  /* Membatasi lebar maksimum halaman menjadi 50rem */
   max-width: 50rem;
+
+  /* Membuat halaman berada di tengah secara horizontal */
+  /* 0 = margin atas dan bawah, auto = margin kiri dan kanan */
   margin: 0 auto;
+
+  /* Memberikan jarak antara isi halaman dan tepi halaman */
   padding: 1rem;
+
+  /* Menggunakan jenis huruf Arial */
   font-family: Arial, sans-serif;
+
+  /* Mengatur jarak antarbaris teks menjadi 1,6 kali ukuran huruf */
   line-height: 1.6;
+
+  /* Mengatur warna teks menjadi abu-abu gelap */
   color: #222;
+
+  /* Memberikan warna latar belakang halaman */
   background: #f4f6fa;
 }
 
+/* Mengatur elemen header dan main dengan gaya yang sama */
 header,
 main {
+  /* Memberikan ruang di dalam elemen */
   padding: 1rem;
+
+  /* Memberikan jarak di bawah setiap elemen */
   margin-bottom: 1rem;
+
+  /* Mengatur latar belakang menjadi putih */
   background: white;
+
+  /* Memberikan garis tepi tipis berwarna abu-abu */
   border: 1px solid #ddd;
 }
 
+/* Mengatur tampilan semua tombol */
 button {
+  /* Memberikan ruang di dalam tombol */
   padding: .75rem 1rem;
+
+  /* Mengatur warna teks tombol menjadi putih */
   color: white;
+
+  /* Memberikan warna latar belakang tombol biru gelap */
   background: #293d7a;
+
+  /* Menghilangkan garis tepi tombol */
   border: 0;
 }
 
+/* Mengatur formulir yang memiliki class="card" */
 form.card {
+  /* Memberikan ruang di dalam formulir */
   padding: 1rem;
+
+  /* Mengatur latar belakang formulir menjadi abu-abu kebiruan */
   background: rgb(234, 240, 240);
 }
 
+/* Mengatur warna teks pada elemen dengan class="notice" */
 .notice {
+  /* Warna biru */
   color: #141bee;
 }
 
+/* Mengatur paragraf yang berada di dalam elemen class="card" */
 .card p {
+  /* Mengatur warna teks paragraf menjadi merah */
   color: rgb(254, 9, 9);
 }
 
+/* Aturan .notice kedua akan menggantikan warna dari aturan .notice pertama */
 .notice {
+  /* Warna biru yang lebih gelap */
+  /* Karena selector sama, aturan ini yang berlaku untuk color */
   color: rgb(21, 73, 129);
 }
+
+/* Mengatur elemen apa pun yang memiliki class="card" */
 .card {
+  /* Lebar yang ditentukan sudah mencakup padding dan border */
   box-sizing: border-box;
+
+  /* Menentukan lebar elemen sebesar 240 piksel */
   width: 240px;
+
+  /* Memberikan ruang di dalam elemen sebesar 16 piksel */
   padding: 16px;
+
+  /* Membuat garis tepi setebal 2 piksel */
+  /* #445 merupakan kode warna abu-abu gelap */
   border: 2px solid #445;
+
+  /* Memberikan jarak luar atas dan bawah sebesar 12 piksel */
+  /* Jarak kiri dan kanan tidak ditentukan */
   margin: 12px 0;
-  
 }

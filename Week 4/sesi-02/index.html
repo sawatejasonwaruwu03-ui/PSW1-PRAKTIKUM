@@ -1,65 +1,117 @@
+<!-- Menandakan bahwa dokumen menggunakan HTML5 -->
 <!doctype html>
+
+<!-- Elemen utama HTML dengan bahasa Indonesia -->
 <html lang="id">
 
 <head>
+  <!-- Mengatur karakter agar teks dan simbol tampil dengan benar -->
   <meta charset="UTF-8">
+
+  <!-- Membuat tampilan website menyesuaikan lebar layar perangkat -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <!-- Menentukan judul yang muncul pada tab browser -->
   <title>Pendaftaran Kegiatan</title>
 
+  <!-- Menghubungkan file HTML dengan CSS untuk mengatur tampilan -->
+  <!-- File style.css berada di dalam folder css -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
+  <!-- Header berisi bagian kepala halaman -->
   <header>
+
+    <!-- Judul utama halaman -->
     <h1>Selamat Datang di Situs Saya</h1>
+
+    <!-- Paragraf pengantar halaman -->
     <p>Halaman pertama Pengembangan Situs Web I.</p>
   </header>
 
+  <!-- Main berisi konten utama halaman -->
   <main>
 
+    <!-- Judul bagian profil -->
     <h2>Profil Singkat</h2>
 
+    <!-- Menampilkan foto profil -->
+    <!-- src menentukan lokasi gambar -->
+    <!-- width menentukan lebar gambar dalam piksel -->
+    <!-- height menentukan tinggi gambar dalam piksel -->
+    <!-- alt memberikan teks alternatif jika gambar tidak tampil -->
     <img src="Gambar1.jpg" width="150" height="200" alt="Foto profil">
 
+    <!-- Paragraf pengenalan diri -->
     <p>Nama saya Sawate Jason Waruwu. Saya sedang belajar web.</p>
 
+    <!-- Section mengelompokkan konten yang saling berkaitan -->
     <section>
+
+      <!-- Judul bagian tujuan belajar -->
       <h2>Tujuan Belajar</h2>
 
+      <!-- Ul membuat daftar tidak berurutan dengan tanda poin -->
       <ul>
+
+        <!-- Li merupakan satu item dalam daftar -->
         <li>Memahami cara kerja web</li>
         <li>Membuat halaman HTML</li>
         <li>Menggunakan Git</li>
       </ul>
     </section>
 
+    <!-- Tombol untuk menampilkan salam melalui JavaScript -->
+    <!-- type="button" mencegah tombol bertindak sebagai pengirim formulir -->
+    <!-- id digunakan JavaScript untuk menemukan tombol ini -->
     <button type="button" id="greeting-button">
       Tampilkan salam
     </button>
 
+    <!-- Hr membuat garis horizontal sebagai pemisah konten -->
     <hr>
 
+    <!-- Judul bagian formulir pendaftaran -->
     <h2>Pendaftaran Kegiatan</h2>
 
+    <!-- Figure mengelompokkan gambar logo dengan keterangannya -->
     <figure>
+
+      <!-- Menampilkan logo kegiatan -->
       <img
         src="LogoSaya.jpeg"
         alt="Logo kegiatan"
         width="150"
         height="200"
       >
+
+      <!-- Figcaption memberikan keterangan gambar -->
       <figcaption>Logo kegiatan.</figcaption>
     </figure>
 
-    <p class="notice">Kolom bertanda wajib harus diisi.Pastikan informasi yang dimasukkan sesuai dengan ketentuan dari formulir dan wajib memeriksa kembali sebelum di kirim.
+    <!-- Paragraf pemberitahuan untuk pengguna -->
+    <!-- class="notice" memungkinkan CSS memberikan gaya khusus pada paragraf ini -->
+    <p class="notice">
+      Kolom bertanda wajib harus diisi. Pastikan informasi yang dimasukkan
+      sesuai dengan ketentuan dari formulir dan wajib memeriksa kembali
+      sebelum dikirim.
     </p>
 
+    <!-- Form digunakan untuk mengumpulkan data pendaftaran -->
+    <!-- class="card" memungkinkan CSS memberikan tampilan seperti kartu -->
+    <!-- action="#" mengarahkan pengiriman ke halaman saat ini -->
+    <!-- method="get" mengirim data melalui URL -->
     <form class="card" action="#" method="get">
 
+      <!-- Label sebagai keterangan untuk kolom nama -->
+      <!-- for="nama" terhubung dengan input yang memiliki id="nama" -->
       <label for="nama">Nama lengkap (wajib)</label>
 
+      <!-- Input untuk memasukkan nama lengkap -->
+      <!-- autocomplete membantu browser mengisi nama secara otomatis -->
+      <!-- required membuat kolom wajib diisi -->
       <input
         id="nama"
         name="nama"
@@ -68,8 +120,10 @@
         required
       >
 
+      <!-- Label untuk kolom email -->
       <label for="email">Email (wajib)</label>
 
+      <!-- type="email" membantu memvalidasi format alamat email -->
       <input
         id="email"
         name="email"
@@ -78,8 +132,11 @@
         required
       >
 
+      <!-- Label untuk kolom nomor telepon -->
       <label for="telepon">Nomor Telepon</label>
 
+      <!-- type="tel" digunakan untuk memasukkan nomor telepon -->
+      <!-- Kolom ini opsional karena tidak memiliki required -->
       <input
         id="telepon"
         name="telepon"
@@ -87,12 +144,20 @@
         autocomplete="tel"
       >
 
+      <!-- Label untuk kolom kode peserta -->
       <label for="kode">Kode peserta (6 angka, wajib)</label>
 
+      <!-- Petunjuk format kode peserta -->
+      <!-- id="kode-help" akan dihubungkan dengan input kode -->
       <p id="kode-help">
         Contoh: 001234. Gunakan tepat enam angka.
       </p>
 
+      <!-- Input kode peserta menggunakan teks agar angka nol di awal tetap terjaga -->
+      <!-- inputmode="numeric" menyarankan keyboard angka pada HP -->
+      <!-- pattern="[0-9]{6}" mewajibkan tepat enam digit angka -->
+      <!-- aria-describedby menghubungkan input dengan petunjuk di atas -->
+      <!-- required membuat kode wajib diisi -->
       <input
         id="kode"
         name="kode"
@@ -103,17 +168,32 @@
         required
       >
 
+      <!-- Label untuk pilihan program studi -->
       <label for="prodi">Program studi (wajib)</label>
 
+      <!-- Select membuat menu pilihan -->
+      <!-- required mewajibkan pengguna memilih program studi -->
       <select id="prodi" name="prodi" required>
+
+        <!-- Opsi awal bernilai kosong sehingga pengguna harus memilih opsi lain -->
         <option value="">Pilih program studi</option>
+
+        <!-- Opsi program studi D4 TRPL -->
         <option value="trpl">D4 TRPL</option>
+
+        <!-- Opsi program studi D3 Teknologi Informasi -->
         <option value="ti">D3 Teknologi Informasi</option>
       </select>
 
+      <!-- Fieldset mengelompokkan pilihan mode kehadiran -->
       <fieldset>
+
+        <!-- Legend memberikan judul kelompok pilihan -->
         <legend>Mode kehadiran (wajib)</legend>
 
+        <!-- Radio memungkinkan pengguna memilih satu opsi dalam kelompok -->
+        <!-- Kedua radio menggunakan name="mode" agar berada dalam kelompok yang sama -->
+        <!-- required membuat pengguna wajib memilih mode kehadiran -->
         <input
           id="luring"
           name="mode"
@@ -122,8 +202,10 @@
           required
         >
 
+        <!-- Label untuk pilihan hadir secara langsung -->
         <label for="luring">Luring</label>
 
+        <!-- Radio untuk pilihan hadir secara daring -->
         <input
           id="daring"
           name="mode"
@@ -131,11 +213,17 @@
           value="daring"
         >
 
+        <!-- Label untuk pilihan daring -->
         <label for="daring">Daring</label>
       </fieldset>
 
+      <!-- Label untuk kolom jumlah tiket -->
       <label for="tiket">Jumlah Tiket</label>
 
+      <!-- Input untuk memasukkan jumlah tiket -->
+      <!-- min="1" menentukan jumlah minimum -->
+      <!-- max="5" menentukan jumlah maksimum -->
+      <!-- step="1" mengatur kenaikan dalam bilangan bulat -->
       <input
         id="tiket"
         name="tiket"
@@ -145,9 +233,13 @@
         step="1"
       >
 
+      <!-- Fieldset mengelompokkan pilihan topik yang diminati -->
       <fieldset>
+
+        <!-- Judul kelompok pilihan topik -->
         <legend>Topik yang diminati</legend>
 
+        <!-- Checkbox memungkinkan pengguna memilih lebih dari satu topik -->
         <input
           id="pengembangan-situs-web-1"
           name="topik"
@@ -155,10 +247,12 @@
           value="Pengembangan Situs Web 1"
         >
 
+        <!-- Label untuk checkbox topik pertama -->
         <label for="pengembangan-situs-web-1">
           Pengembangan Situs Web 1
         </label>
 
+        <!-- Checkbox untuk topik kedua -->
         <input
           id="dasar-pemrograman"
           name="topik"
@@ -166,13 +260,18 @@
           value="Dasar Pemrograman"
         >
 
+        <!-- Label untuk checkbox topik kedua -->
         <label for="dasar-pemrograman">
           Dasar Pemrograman
         </label>
       </fieldset>
 
+      <!-- Label untuk kolom catatan opsional -->
       <label for="catatan">Catatan (opsional)</label>
 
+      <!-- Textarea menyediakan kolom untuk teks beberapa baris -->
+      <!-- rows="4" menentukan tinggi awal sekitar empat baris -->
+      <!-- maxlength="300" membatasi teks maksimal 300 karakter -->
       <textarea
         id="catatan"
         name="catatan"
@@ -180,16 +279,23 @@
         maxlength="300"
       ></textarea>
 
+      <!-- Tombol untuk mengirim formulir -->
       <button type="submit">Daftar</button>
 
     </form>
 
   </main>
 
+  <!-- Footer merupakan bagian bawah halaman -->
   <footer>
+
+    <!-- Paragraf informasi mengenai tujuan pembuatan website -->
     <p>Dibuat untuk praktikum Pengembangan Situs Web I.</p>
   </footer>
 
+  <!-- Menghubungkan file JavaScript eksternal -->
+  <!-- File main.js berada di dalam folder js -->
+  <!-- JavaScript ini dapat mengatur interaksi tombol salam -->
   <script src="js/main.js"></script>
 
 </body>

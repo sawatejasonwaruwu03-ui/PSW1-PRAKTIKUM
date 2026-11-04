@@ -1,201 +1,259 @@
 
+/* :root mewakili elemen akar dokumen HTML.
+   Variabel yang dibuat di sini dapat digunakan kembali di seluruh CSS */
 :root {
-    font-size: 16px;
-    --brand: #4578de;
-    --space: 1rem;
-    --surface: rgb(239, 234, 234);
-    --ink: #050f1d;
+    font-size: 16px;              /* Menetapkan ukuran font dasar menjadi 16px */
+    --brand: #4578de;             /* Menyimpan warna utama website */
+    --space: 1rem;                /* Menyimpan ukuran jarak standar */
+    --surface: rgb(239, 234, 234); /* Menyimpan warna latar area konten */
+    --ink: #050f1d;                /* Menyimpan warna teks utama */
 }
 
+
+/* Memilih semua elemen, termasuk elemen semu before dan after */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+    /* Padding dan border dihitung sebagai bagian dari ukuran elemen */
 }
 
 
+/* Mengatur tampilan dasar seluruh halaman */
 body {
-    max-width: 50rem;
-    width: 100%;
-    margin: 0 auto;
-    padding: var(--space);
-    font-family: Arial, sans-serif;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--ink);
-    background: #eceff4;
+    max-width: 50rem;       /* Membatasi lebar halaman maksimal 50rem */
+    width: 100%;            /* Menggunakan seluruh lebar yang tersedia */
+    margin: 0 auto;         /* Menghilangkan margin vertikal dan memusatkan halaman */
+    padding: var(--space);  /* Memberikan jarak di dalam tepi halaman */
+    font-family: Arial, sans-serif; /* Mengatur jenis huruf */
+    font-size: 1rem;        /* Menggunakan ukuran font dasar */
+    line-height: 1.6;       /* Mengatur jarak antarbaris teks */
+    color: var(--ink);      /* Menggunakan warna teks dari variabel */
+    background: #eceff4;    /* Mengatur warna latar halaman */
 }
 
 
+/* Mengatur tampilan judul utama */
 h1 {
-    font-size: 2rem;
-    line-height: 1.2;
+    font-size: 2rem;  /* Ukuran font dua kali ukuran dasar */
+    line-height: 1.2; /* Mengatur jarak antarbaris judul */
 }
 
+
+/* Membatasi lebar paragraf agar lebih nyaman dibaca */
 p {
     max-width: 65ch;
+    /* Membatasi lebar berdasarkan perkiraan 65 karakter */
 }
 
 
+/* Memberikan tampilan dasar yang sama pada header dan main */
 header,
 main {
-    padding: var(--space);
-    margin-bottom: var(--space);
-    background: var(--surface);
-    border: 1px solid #755a5a;
+    padding: var(--space);       /* Jarak antara isi dan tepi elemen */
+    margin-bottom: var(--space); /* Jarak di bawah elemen */
+    background: var(--surface);  /* Menggunakan warna latar dari variabel */
+    border: 1px solid #755a5a;   /* Membuat garis tepi setebal 1px */
 }
 
+
+/* Mengatur lebar dan posisi konten utama */
 main {
-    width: 90%;
-    max-width: 60rem;
-    margin-inline: auto;
+    width: 90%;          /* Lebar main sebesar 90% dari ruang induknya */
+    max-width: 60rem;    /* Membatasi lebar maksimum main menjadi 60rem */
+    margin-inline: auto; /* Memusatkan main secara horizontal */
 }
 
 
+/* Mengatur warna latar khusus untuk form dengan class card */
 form.card {
     background: rgb(245, 244, 227);
+    /* Aturan hanya berlaku pada elemen form yang memiliki class="card" */
 }
 
+
+/* Mengatur tampilan setiap kartu */
 .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    flex: 1 1 15rem;
-    padding:  var(--space-2, 1rem);
-    border: 3px solid rgb(8, 38, 72);
-    min-width: 0;
+    display: flex;          /* Mengaktifkan tata letak Flexbox */
+    flex-direction: column; /* Menyusun isi kartu dari atas ke bawah */
+    gap: 0.5rem;             /* Memberikan jarak antarisi kartu */
+    flex: 1 1 15rem;         /* Mengatur kemampuan kartu membesar dan mengecil,
+                               dengan ukuran dasar 15rem dalam wadah Flexbox */
+    padding: var(--space-2, 1rem);
+    /* Menggunakan --space-2 jika tersedia; jika tidak, gunakan 1rem */
+    border: 3px solid rgb(8, 38, 72); /* Membuat garis tepi setebal 3px */
+    min-width: 0;           /* Mengizinkan elemen mengecil sesuai ruang tersedia */
 }
 
 
+/* Mencegah kata panjang pada judul kartu melampaui batas kartu */
 .card h2 {
     overflow-wrap: anywhere;
+    /* Mengizinkan pemutusan kata panjang jika diperlukan */
 }
 
+
+/* Menghilangkan margin bawaan judul dan paragraf di dalam kartu */
 .card h2,
 .card p {
     margin: 0;
+    /* Menghapus jarak luar bawaan browser */
 }
 
+
+/* Mengubah warna paragraf di dalam kartu menjadi merah */
 .card p {
     color: rgb(254, 9, 9);
 }
 
+
+/* Mengatur posisi tautan di dalam kartu */
 .card a {
     align-self: start;
+    /* Membuat tautan mengikuti ukuran kontennya pada sumbu silang */
 }
 
+
+/* Mengatur warna teks elemen dengan class notice */
 .notice {
     color: var(--brand);
+    /* Menggunakan warna utama dari variabel --brand */
 }
 
 
+/* Mengatur tampilan tombol */
 button {
-    padding: 0.75rem 1rem;
-    color: white;
-    background: var(--brand);
-    border: 0;
+    padding: 0.75rem 1rem; /* Jarak dalam tombol: vertikal lalu horizontal */
+    color: white;          /* Warna teks putih */
+    background: var(--brand); /* Warna latar menggunakan warna utama */
+    border: 0;              /* Menghilangkan garis tepi tombol */
 }
 
+
+/* Menampilkan indikator fokus pada tombol dan input
+   saat fokus terlihat, misalnya ketika menggunakan keyboard */
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid var(--brand);
-    outline-offset: 3px;
+    outline: 3px solid var(--brand); /* Membuat garis fokus setebal 3px */
+    outline-offset: 3px;             /* Memberi jarak antara elemen dan garis fokus */
 }
 
 
+/* Mengatur susunan elemen di dalam formulir catatan */
 .catatan {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
+    display: flex;           /* Mengaktifkan Flexbox */
+    flex-direction: column;  /* Menyusun elemen secara vertikal */
+    align-items: flex-start; /* Meratakan elemen ke sisi awal, biasanya kiri */
+    gap: 5px;                /* Jarak antar elemen sebesar 5px */
 }
 
+
+/* Mengatur ukuran textarea di dalam elemen catatan */
 .catatan textarea {
-    width: 300px;
-    height: 50px;
-    max-width: 100%;
+    width: 300px;    /* Lebar awal textarea sebesar 300px */
+    height: 50px;    /* Tinggi textarea sebesar 50px */
+    max-width: 100%; /* Mencegah textarea melebihi lebar wadah */
 }
 
 
+/* Mengatur tampilan daftar navigasi */
 .nav-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    display: flex;        /* Menyusun item navigasi menggunakan Flexbox */
+    flex-wrap: wrap;      /* Mengizinkan item pindah ke baris berikutnya */
+    gap: 0.75rem;          /* Jarak antaritem navigasi */
+    list-style: none;     /* Menghilangkan bullet pada daftar */
+    padding: 0;            /* Menghilangkan padding bawaan */
+    margin: 0;             /* Menghilangkan margin bawaan */
 }
 
+
+/* Mengatur ukuran item daftar navigasi */
 .nav-list li {
-   min-width: 0;
-   max-width: 100%;
+    min-width: 0;   /* Mengizinkan item mengecil jika ruang terbatas */
+    max-width: 100%; /* Membatasi lebar item sesuai wadahnya */
 }
 
+
+/* Mencegah teks tautan navigasi yang panjang keluar dari wadah */
 .nav-list a {
-   overflow-wrap: anywhere;
+    overflow-wrap: anywhere;
+    /* Memungkinkan teks panjang berpindah baris */
 }
 
+
+/* Membatasi lebar elemen input, select, dan textarea */
 input,
 select,
 textarea {
-    max-width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
+    max-width: 100%; /* Mencegah elemen melebihi lebar wadah */
+    min-width: 0;    /* Mengizinkan elemen mengecil */
+    box-sizing: border-box; /* Memasukkan padding dan border dalam ukuran */
 }
 
 
-
+/* Mengatur katalog kegiatan menggunakan CSS Grid */
 .catalog {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: 1fr;
+    display: grid;           /* Mengaktifkan CSS Grid */
+    gap: 1rem;                /* Jarak antarbaris dan antarkolom */
+    grid-template-columns: 1fr; /* Secara default, kartu disusun dalam satu kolom */
 }
 
+
+/* Aturan ini berlaku ketika lebar viewport minimal 48rem */
 @media (min-width: 48rem) {
     .catalog {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        /* Menyusun kartu menjadi dua kolom dengan lebar yang fleksibel.
+           minmax(0, 1fr) membantu kolom mengecil tanpa dipaksa
+           oleh ukuran minimum otomatis dari kontennya */
     }
 }
 
 
+/* Mengatur kembali tampilan formulir catatan */
 .catatan {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.5rem;
-    max-width: 280px;
+    display: flex;           /* Menggunakan Flexbox */
+    flex-direction: column;  /* Menyusun label, input, dan tombol secara vertikal */
+    align-items: flex-start; /* Meratakan elemen ke sisi awal */
+    gap: 0.5rem;              /* Jarak antar elemen sebesar 0.5rem */
+    max-width: 280px;         /* Membatasi lebar formulir menjadi 280px */
 }
 
+
+/* Mengatur tampilan input di dalam formulir catatan */
 .catatan input {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    padding: 0.5rem;
-    box-sizing: border-box;
+    width: 100%;       /* Input memenuhi lebar wadah yang tersedia */
+    max-width: 100%;   /* Mencegah input melampaui wadah */
+    min-width: 0;      /* Mengizinkan input mengecil */
+    padding: 0.5rem;   /* Memberikan ruang di dalam input */
+    box-sizing: border-box; /* Padding dan border termasuk dalam ukuran */
 }
 
+
+/* Mengatur ukuran tombol pada formulir catatan */
 .catatan button {
-    padding: 0.5rem 0.75rem;
-    max-width: 100%;
+    padding: 0.5rem 0.75rem; /* Mengatur jarak dalam tombol */
+    max-width: 100%;         /* Mencegah tombol melebihi lebar wadah */
 }
 
+
+/* Aturan tambahan untuk semua tombol */
 button {
-    max-width: 100%;
-    white-space: normal;
-    overflow-wrap: anywhere;
+    max-width: 100%;       /* Membatasi lebar tombol */
+    white-space: normal;   /* Mengizinkan teks tombol berpindah baris */
+    overflow-wrap: anywhere; /* Mencegah kata panjang melampaui batas tombol */
 }
 
 
+/* Mengatur agar label tidak melebihi lebar wadah */
 label {
-    max-width: 100%;
-    overflow-wrap: anywhere;
+    max-width: 100%;       /* Membatasi lebar label */
+    overflow-wrap: anywhere; /* Mengizinkan teks panjang berpindah baris */
 }
 
+
+/* Membatasi ukuran semua formulir */
 form {
-    min-width: 0;
-    max-width: 100%;
+    min-width: 0;  /* Mengizinkan formulir mengecil sesuai ruang */
+    max-width: 100%; /* Mencegah formulir melebihi lebar wadah */
 }
-
-
-
-

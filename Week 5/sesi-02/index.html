@@ -1,72 +1,140 @@
+
 <!doctype html>
+<!-- Menentukan bahwa dokumen menggunakan HTML5 -->
+
 <html lang="id">
+<!-- Menentukan bahasa utama halaman adalah Bahasa Indonesia -->
 
 <head>
+    <!-- Bagian head berisi informasi tentang halaman web -->
+
     <meta charset="UTF-8">
+    <!-- Mengatur encoding karakter agar huruf dan simbol tampil dengan benar -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat tentang isi halaman web -->
+
     <title>Beranda | Komunitas Web Mahasiswa</title>
+    <!-- Menentukan judul halaman yang tampil pada tab browser -->
+
     <link rel="stylesheet" href="style.css">
+    <!-- Menghubungkan file CSS untuk mengatur tampilan halaman -->
 </head>
 
 <body>
+    <!-- Bagian body berisi seluruh konten yang ditampilkan di browser -->
 
     <header>
+        <!-- Header merupakan bagian kepala halaman web -->
+
         <h1>Komunitas Web Mahasiswa</h1>
+        <!-- h1 adalah judul utama halaman -->
+
         <p>Belajar, berbagi, dan membangun situs bersama.</p>
+        <!-- p digunakan untuk menampilkan paragraf -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav berisi tautan navigasi utama.
+                 aria-label membantu teknologi pembaca layar mengenali navigasi -->
+
             <ul class="nav-list">
+                <!-- ul membuat daftar yang tidak menggunakan nomor -->
+
                 <li><a href="kegiatan">Kegiatan</a></li>
+                <!-- li adalah item daftar, sedangkan a membuat tautan ke halaman atau alamat tujuan -->
+
                 <li><a href="kontak">Kontak</a></li>
+                <!-- Tautan menuju bagian atau halaman kontak -->
             </ul>
         </nav>
     </header>
 
     <main>
+        <!-- main berisi konten utama halaman web -->
 
         <section id="tentang">
+            <!-- section mengelompokkan konten berdasarkan topik.
+                 id="tentang" menjadi penanda unik bagian ini -->
+
             <h2>Tentang Komunitas</h2>
+            <!-- h2 adalah judul bagian -->
+
             <p>Komunitas ini membantu mahasiswa belajar web.</p>
+            <!-- Menjelaskan tujuan komunitas -->
         </section>
 
         <section id="kegiatan">
+            <!-- Bagian yang menampilkan berbagai kegiatan mahasiswa -->
+
             <h2>Kegiatan Mahasiswa</h2>
+            <!-- Judul bagian kegiatan -->
 
             <div class="cards">
+                <!-- div digunakan sebagai wadah untuk mengelompokkan beberapa kartu.
+                     class="cards" dapat diberi aturan tampilan melalui CSS -->
 
                 <article class="card">
+                    <!-- article digunakan untuk konten mandiri,
+                         sedangkan class="card" menandai kartu kegiatan -->
+
                     <h2>Lokakarya HTML untuk meningkatkan Kemampuan untuk membuat dan Mengembangkan Website</h2>
+                    <!-- Judul kegiatan lokakarya HTML -->
+
                     <p>Belajar struktur.</p>
+                    <!-- Penjelasan singkat tentang kegiatan -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu kedua untuk kegiatan diskusi CSS -->
+
                     <h2>Diskusi CSS</h2>
+                    <!-- Judul kegiatan -->
+
                     <p>Belajar tampilan.</p>
+                    <!-- Penjelasan kegiatan -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu ketiga untuk kegiatan audit web -->
+
                     <h2>Audit Web</h2>
+                    <!-- Judul kegiatan -->
+
                     <p>Menguji kualitas.</p>
+                    <!-- Penjelasan kegiatan -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu keempat untuk proyek kolaboratif -->
+
                     <h2>Proyek Kolaboratif</h2>
+                    <!-- Judul kegiatan -->
+
                     <p>Membangun situs bersama.</p>
+                    <!-- Penjelasan kegiatan -->
                 </article>
             </div>
         </section>
-
     </main>
 
     <aside>
+        <!-- aside berisi informasi tambahan yang berkaitan dengan konten utama -->
+
         <h2>Informasi Tambahan</h2>
+        <!-- Judul informasi tambahan -->
+
         <p>Pendaftaran anggota dibuka setiap semester.</p>
+        <!-- Informasi tentang pendaftaran anggota -->
     </aside>
 
     <footer id="kontak">
+        <!-- footer merupakan bagian bawah halaman.
+             id="kontak" menjadi penanda untuk bagian kontak -->
+
         Kontak: kegiatan@example.com
+        <!-- Menampilkan alamat email komunitas -->
     </footer>
 
 </body>
-
 </html>
+<!-- Penutup dokumen HTML -->

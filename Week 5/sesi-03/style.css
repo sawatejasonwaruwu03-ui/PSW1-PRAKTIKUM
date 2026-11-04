@@ -1,136 +1,185 @@
 
+/* :root digunakan untuk menyimpan variabel CSS
+   agar nilainya bisa digunakan kembali di bagian lain */
 :root {
-    --brand: #4578de;
-    --space: 1rem;
-    --surface: rgb(239, 234, 234);
-    --ink: #050f1d;
+    --brand: #4578de;              /* Warna utama untuk tombol dan elemen tertentu */
+    --space: 1rem;                 /* Ukuran jarak standar, biasanya 16px */
+    --surface: rgb(239, 234, 234); /* Warna latar untuk area konten */
+    --ink: #050f1d;                /* Warna teks utama */
 }
 
+
+/* Memilih semua elemen HTML dan elemen semu before serta after */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
+    /* Padding dan border dihitung sebagai bagian dari ukuran elemen */
 }
 
 
+/* Mengatur tampilan dasar seluruh halaman */
 body {
-    max-width: 50rem;
-    width: 100%;
-    margin: 0 auto;
-    padding: var(--space);
-    font-family: Arial, sans-serif;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--ink);
-    background: #eceff4;
+    max-width: 50rem;       /* Membatasi lebar halaman hingga 50rem */
+    width: 100%;            /* Memungkinkan halaman menggunakan lebar yang tersedia */
+    margin: 0 auto;         /* Menghilangkan margin atas-bawah dan memusatkan halaman */
+    padding: var(--space);  /* Memberikan jarak di dalam tepi halaman */
+    font-family: Arial, sans-serif; /* Mengatur jenis huruf */
+    font-size: 1rem;        /* Mengatur ukuran huruf dasar */
+    line-height: 1.6;       /* Mengatur jarak antarbaris teks */
+    color: var(--ink);      /* Menggunakan variabel warna teks */
+    background: #eceff4;    /* Memberikan warna latar belakang halaman */
 }
 
 
+/* Mengatur tampilan judul utama */
 h1 {
-    font-size: 2rem;
-    line-height: 1.2;
+    font-size: 2rem;  /* Ukuran huruf dua kali ukuran dasar */
+    line-height: 1.2; /* Mengatur jarak antarbaris judul */
 }
 
+
+/* Membatasi lebar paragraf agar lebih nyaman dibaca */
 p {
     max-width: 65ch;
+    /* Membatasi lebar paragraf berdasarkan perkiraan 65 karakter */
 }
 
 
+/* Memberikan tampilan dasar yang sama pada header dan main */
 header,
 main {
-    padding: var(--space);
-    margin-bottom: var(--space);
-    background: var(--surface);
-    border: 1px solid #755a5a;
+    padding: var(--space);       /* Jarak antara isi dan tepi elemen */
+    margin-bottom: var(--space); /* Jarak di bawah elemen */
+    background: var(--surface);  /* Menggunakan warna latar dari variabel */
+    border: 1px solid #755a5a;   /* Membuat garis tepi setebal 1px */
 }
 
+
+/* Mengatur lebar dan posisi konten utama */
 main {
-    width: 90%;
-    max-width: 60rem;
-    margin-inline: auto;
+    width: 90%;          /* Lebar main sebesar 90% dari ruang induknya */
+    max-width: 60rem;    /* Membatasi lebar maksimum main */
+    margin-inline: auto; /* Memusatkan main secara horizontal */
 }
 
 
+/* Mengatur warna latar khusus untuk form dengan class card */
 form.card {
     background: rgb(245, 244, 227);
+    /* Hanya berlaku pada elemen form yang memiliki class="card" */
 }
 
+
+/* Mengatur tampilan setiap elemen dengan class card */
 .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    flex: 1 1 15rem;
-    padding:  var(--space-2, 1rem);
-    border: 1px solid rgb(8, 38, 72);
-    min-width: 0;
+    display: flex;          /* Menggunakan tata letak Flexbox */
+    flex-direction: column; /* Menyusun isi kartu dari atas ke bawah */
+    gap: 0.5rem;             /* Memberikan jarak 0.5rem antarisi kartu */
+    flex: 1 1 15rem;         /* Mengatur kemampuan kartu membesar dan mengecil,
+                               dengan ukuran dasar 15rem jika berada dalam flex container */
+    padding: var(--space-2, 1rem);
+    /* Menggunakan --space-2 jika tersedia; jika tidak, menggunakan 1rem */
+    border: 1px solid rgb(8, 38, 72); /* Garis tepi kartu berwarna biru gelap */
+    min-width: 0;           /* Memungkinkan kartu mengecil agar isi tidak memaksa lebarnya */
 }
 
 
+/* Mencegah kata panjang pada judul kartu melampaui batas kartu */
 .card h2 {
     overflow-wrap: anywhere;
+    /* Mengizinkan pemutusan kata panjang jika diperlukan */
 }
 
+
+/* Menghilangkan margin bawaan judul dan paragraf di dalam kartu */
 .card h2,
 .card p {
     margin: 0;
+    /* Menghapus jarak luar bawaan browser pada h2 dan p */
 }
 
+
+/* Mengatur warna paragraf yang berada di dalam kartu */
 .card p {
-    color: rgb(254, 9, 9);
+    color: rgb(254, 9, 9); /* Mengubah teks paragraf menjadi merah */
 }
 
+
+/* Mengatur posisi tautan di dalam kartu */
 .card a {
     align-self: start;
+    /* Membuat tautan mengikuti ukuran kontennya dan berada di awal sumbu silang */
 }
 
+
+/* Mengatur warna teks elemen dengan class notice */
 .notice {
     color: var(--brand);
+    /* Menggunakan warna utama yang didefinisikan di :root */
 }
 
 
+/* Mengatur tampilan tombol */
 button {
-    padding: 0.75rem 1rem;
-    color: white;
-    background: var(--brand);
-    border: 0;
+    padding: 0.75rem 1rem; /* Jarak dalam tombol: vertikal lalu horizontal */
+    color: white;          /* Warna teks tombol putih */
+    background: var(--brand); /* Warna latar tombol menggunakan warna utama */
+    border: 0;             /* Menghilangkan garis tepi tombol */
 }
 
+
+/* Menampilkan indikator fokus pada tombol dan input
+   ketika mendapatkan fokus yang terlihat, misalnya melalui keyboard */
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid var(--brand);
-    outline-offset: 3px;
+    outline: 3px solid var(--brand); /* Membuat garis fokus setebal 3px */
+    outline-offset: 3px;             /* Memberikan jarak garis fokus dari elemen */
 }
 
 
+/* Mengatur tata letak elemen dengan class catatan */
 .catatan {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
+    display: flex;           /* Mengaktifkan Flexbox */
+    flex-direction: column;  /* Menyusun elemen secara vertikal */
+    align-items: flex-start; /* Meratakan elemen ke sisi awal, biasanya kiri */
+    gap: 5px;                /* Jarak antar elemen sebesar 5px */
 }
 
+
+/* Mengatur ukuran kotak teks di dalam elemen catatan */
 .catatan textarea {
-    width: 300px;
-    height: 50px;
-    max-width: 100%;
+    width: 300px;   /* Lebar kotak teks sebesar 300px */
+    height: 50px;   /* Tinggi kotak teks sebesar 50px */
+    max-width: 100%; /* Mencegah kotak teks melebihi lebar wadahnya */
 }
 
 
+/* Mengatur daftar navigasi */
 .nav-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    display: flex;        /* Menyusun tautan navigasi menggunakan Flexbox */
+    flex-wrap: wrap;      /* Mengizinkan item pindah ke baris berikutnya */
+    gap: 1rem;             /* Jarak antaritem navigasi */
+    list-style: none;     /* Menghilangkan bullet pada daftar */
+    padding: 0;            /* Menghilangkan padding bawaan daftar */
+    margin: 0;             /* Menghilangkan margin bawaan daftar */
 }
 
 
+/* Mengatur wadah kumpulan kartu kegiatan menggunakan CSS Grid */
 .catalog {
-    display: grid;
-    gap: 1rem;
+    display: grid; /* Menggunakan tata letak Grid */
+    gap: 1rem;      /* Memberikan jarak antarbaris dan antarkolom */
+
     grid-template-columns: repeat(
         auto-fit,
         minmax(min(100%, 15rem), 1fr)
     );
+    /* Membuat kolom kartu secara otomatis:
+       - repeat() mengulang pola kolom.
+       - auto-fit menyesuaikan jumlah kolom dengan ruang yang tersedia.
+       - minmax() menentukan ukuran minimum dan maksimum kolom.
+       - min(100%, 15rem) mencegah kolom lebih lebar dari wadah
+         jika ruangnya lebih sempit daripada 15rem.
+       - 1fr membuat kolom membagi ruang yang tersedia secara fleksibel. */
 }

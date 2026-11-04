@@ -1,227 +1,266 @@
 
+/* :root mewakili elemen HTML utama.
+   Variabel CSS yang didefinisikan di sini bisa digunakan di seluruh halaman. */
 :root {
-    font-size: 16px;
-    --brand: #4578de;
-    --space: 1rem;
-    --surface: rgb(239, 234, 234);
-    --ink: #050f1d;
+    font-size: 16px; /* Ukuran dasar font untuk perhitungan satuan rem. */
+
+    --brand: #4578de; /* Variabel warna utama, digunakan pada tombol dan teks tertentu. */
+    --space: 1rem; /* Variabel jarak standar, setara 16px jika ukuran dasar 16px. */
+    --surface: rgb(239, 234, 234); /* Warna latar untuk header dan main. */
+    --ink: #050f1d; /* Warna utama teks. */
 }
 
+/* Memilih semua elemen, termasuk pseudo-element ::before dan ::after.
+   border-box membuat padding dan border termasuk dalam ukuran elemen. */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
-
+/* Mengatur tampilan dasar seluruh halaman. */
 body {
-    max-width: 50rem;
-    width: 100%;
-    margin: 0 auto;
-    padding: var(--space);
-    font-family: Arial, sans-serif;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--ink);
-    background: #eceff4;
+    max-width: 50rem; /* Lebar maksimum body adalah 50rem atau 800px. */
+    width: 100%; /* Body menggunakan lebar yang tersedia, hingga batas maksimum. */
+    margin: 0 auto; /* Menghilangkan margin vertikal dan memusatkan body secara horizontal. */
+    padding: var(--space); /* Memberi jarak bagian dalam menggunakan variabel --space. */
+    font-family: Arial, sans-serif; /* Memakai Arial, dengan sans-serif sebagai alternatif. */
+    font-size: 1rem; /* Ukuran teks dasar sebesar 1rem. */
+    line-height: 1.6; /* Jarak antarbaris sebesar 1,6 kali ukuran font. */
+    color: var(--ink); /* Menggunakan warna teks dari variabel --ink. */
+    background: #eceff4; /* Memberi warna latar belakang halaman. */
 }
 
-
+/* Mengatur judul utama h1. */
 h1 {
+    /* clamp(minimum, ukuran fleksibel, maksimum).
+       Ukuran menyesuaikan layar, tetapi tidak kurang dari 1.75rem
+       dan tidak lebih dari 3rem. */
     font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem);
-    line-height: 1.2;
+    line-height: 1.2; /* Mengatur jarak antarbaris judul. */
 }
 
+/* Mengatur paragraf. */
 p {
-    max-width: 65ch;
+    max-width: 65ch; /* Membatasi lebar paragraf berdasarkan lebar karakter. */
 }
 
-
+/* Header dan main mendapatkan gaya dasar yang sama. */
 header,
 main {
-    padding: var(--space);
-    margin-bottom: var(--space);
-    background: var(--surface);
-    border: 1px solid #755a5a;
+    padding: var(--space); /* Jarak antara isi dan tepi elemen. */
+    margin-bottom: var(--space); /* Jarak di bawah elemen. */
+    background: var(--surface); /* Menggunakan warna latar dari variabel. */
+    border: 1px solid #755a5a; /* Memberi garis tepi setebal 1px. */
 }
 
+/* Aturan tambahan khusus untuk main. */
 main {
-    width: 90%;
-    max-width: 60rem;
-    margin-inline: auto;
+    width: 90%; /* Lebar main sebesar 90% dari ruang induknya. */
+    max-width: 60rem; /* Lebar maksimum main adalah 60rem. */
+    margin-inline: auto; /* Memusatkan main secara horizontal. */
 }
 
-
+/* Mengatur latar belakang form jika memiliki class card.
+   Aturan ini berlaku pada elemen form.card. */
 form.card {
     background: rgb(245, 244, 227);
 }
 
+/* Mengatur tampilan semua elemen dengan class card. */
 .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    flex: 1 1 15rem;
-    padding: 1rem;
-    border: 3px solid rgb(8, 38, 72);
-    min-width: 0;
+    display: flex; /* Menggunakan Flexbox untuk menyusun isi kartu. */
+    flex-direction: column; /* Menyusun isi kartu secara vertikal. */
+    gap: 0.5rem; /* Jarak antarisi kartu sebesar 0.5rem. */
+    flex: 1 1 15rem; /* Pengaturan pertumbuhan, penyusutan, dan ukuran dasar Flexbox. */
+    padding: 1rem; /* Jarak antara isi kartu dan garis tepi. */
+    border: 3px solid rgb(8, 38, 72); /* Garis tepi kartu setebal 3px. */
+    min-width: 0; /* Memungkinkan kartu menyusut agar tidak melampaui wadah. */
 }
 
+/* Mengatur pemenggalan teks pada h2 di dalam kartu. */
 .card h2 {
-    overflow-wrap: anywhere;
+    overflow-wrap: anywhere; /* Memungkinkan kata panjang terpotong ke baris berikutnya. */
 }
 
+/* Menghilangkan margin bawaan pada judul h2 dan paragraf di dalam kartu. */
 .card h2,
 .card p {
     margin: 0;
 }
 
+/* Mengatur warna paragraf di dalam kartu. */
 .card p {
-    color: rgb(254, 9, 9);
+    color: rgb(254, 9, 9); /* Warna merah. */
 }
 
+/* Mengatur tautan di dalam kartu. */
 .card a {
-    align-self: start;
+    align-self: start; /* Membuat tautan tidak melebar memenuhi seluruh lebar kartu. */
 }
 
+/* Mengatur warna teks pada elemen dengan class notice. */
 .notice {
-    color: var(--brand);
+    color: var(--brand); /* Menggunakan warna utama dari variabel --brand. */
 }
 
-
+/* Mengatur tampilan semua tombol. */
 button {
-    padding: 0.75rem 1rem;
-    color: white;
-    background: var(--brand);
-    border: 0;
+    padding: 0.75rem 1rem; /* Jarak dalam: vertikal 0.75rem, horizontal 1rem. */
+    color: white; /* Warna teks tombol putih. */
+    background: var(--brand); /* Warna latar tombol menggunakan warna utama. */
+    border: 0; /* Menghilangkan garis tepi bawaan tombol. */
 }
 
+/* Memberi penanda fokus yang terlihat saat tombol atau input
+   difokuskan menggunakan keyboard atau mekanisme fokus yang sesuai. */
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid var(--brand);
-    outline-offset: 3px;
+    outline: 3px solid var(--brand); /* Garis fokus setebal 3px. */
+    outline-offset: 3px; /* Memberi jarak antara elemen dan garis fokus. */
 }
 
-
+/* Mengatur formulir dengan class catatan. */
 .catatan {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
+    display: flex; /* Menggunakan Flexbox. */
+    flex-direction: column; /* Menyusun label, input, dan tombol secara vertikal. */
+    align-items: flex-start; /* Membuat isi mengikuti sisi kiri, bukan melebar semua. */
+    gap: 5px; /* Jarak antaritem sebesar 5px. */
 }
 
+/* Mengatur textarea yang berada di dalam .catatan. */
 .catatan textarea {
-    width: 300px;
-    height: 50px;
-    max-width: 100%;
+    width: 300px; /* Lebar textarea ditetapkan sebesar 300px. */
+    height: 50px; /* Tinggi textarea ditetapkan sebesar 50px. */
+    max-width: 100%; /* Mencegah textarea melebihi lebar wadahnya. */
 }
 
-
+/* Mengatur daftar navigasi. */
 .nav-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    display: flex; /* Menyusun item navigasi menggunakan Flexbox. */
+    flex-wrap: wrap; /* Memungkinkan item pindah ke baris baru jika tidak muat. */
+    gap: 0.75rem; /* Jarak antaritem navigasi. */
+    list-style: none; /* Menghilangkan bullet pada daftar. */
+    padding: 0; /* Menghilangkan padding bawaan daftar. */
+    margin: 0; /* Menghilangkan margin bawaan daftar. */
 }
 
+/* Mengatur setiap item li dalam navigasi. */
 .nav-list li {
-   min-width: 0;
-   max-width: 100%;
+    min-width: 0; /* Mengizinkan item menyusut. */
+    max-width: 100%; /* Membatasi lebar item agar tidak melebihi wadah. */
 }
 
+/* Mengatur teks tautan navigasi agar dapat membungkus jika panjang. */
 .nav-list a {
-   overflow-wrap: anywhere;
+    overflow-wrap: anywhere; /* Mencegah teks panjang melampaui wadah. */
 }
 
+/* Mengatur batas ukuran semua input, select, dan textarea. */
 input,
 select,
 textarea {
-    max-width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
+    max-width: 100%; /* Lebar maksimum tidak melebihi wadah. */
+    min-width: 0; /* Memungkinkan elemen menyusut. */
+    box-sizing: border-box; /* Padding dan border masuk dalam perhitungan ukuran. */
 }
 
-
-
+/* Mengatur kumpulan kartu kegiatan. */
 .catalog {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: 1fr;
+    display: grid; /* Menggunakan CSS Grid untuk tata letak kartu. */
+    gap: 1rem; /* Jarak antarbaris dan antarkolom sebesar 1rem. */
+    grid-template-columns: 1fr; /* Secara default, satu kolom. */
 }
 
+/* Media query berlaku ketika lebar viewport minimal 48rem (768px
+   jika ukuran dasar font adalah 16px). */
 @media (min-width: 48rem) {
     .catalog {
+        /* Membuat dua kolom dengan ukuran yang sama.
+           minmax(0, 1fr) membantu mencegah kolom melebar
+           akibat konten yang terlalu panjang. */
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-
+/* Aturan .catatan ini muncul lagi.
+   Nilai yang sama akan menggantikan nilai sebelumnya,
+   sedangkan properti yang tidak ditulis tetap berlaku. */
 .catatan {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.5rem;
-    max-width: 280px;
+    display: flex; /* Menyusun isi menggunakan Flexbox. */
+    flex-direction: column; /* Menyusun isi secara vertikal. */
+    align-items: flex-start; /* Isi dimulai dari sisi kiri. */
+    gap: 0.5rem; /* Jarak antaritem menjadi 0.5rem, menggantikan 5px sebelumnya. */
+    max-width: 280px; /* Lebar maksimum formulir catatan menjadi 280px. */
 }
 
+/* Mengatur input di dalam formulir catatan. */
 .catatan input {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    padding: 0.5rem;
-    box-sizing: border-box;
+    width: 100%; /* Input mengisi lebar wadah yang tersedia. */
+    max-width: 100%; /* Input tidak boleh melampaui wadah. */
+    min-width: 0; /* Input boleh menyusut. */
+    padding: 0.5rem; /* Jarak di dalam input. */
+    box-sizing: border-box; /* Padding termasuk dalam ukuran total input. */
 }
 
+/* Mengatur tombol khusus di dalam formulir catatan. */
 .catatan button {
-    padding: 0.5rem 0.75rem;
-    max-width: 100%;
+    padding: 0.5rem 0.75rem; /* Padding tombol dibuat lebih kecil. */
+    max-width: 100%; /* Tombol tidak melebihi lebar wadah. */
 }
 
+/* Aturan button ini muncul lagi.
+   Properti dari aturan button sebelumnya tetap berlaku,
+   lalu properti berikut ditambahkan atau menggantikannya. */
 button {
-    max-width: 100%;
-    white-space: normal;
-    overflow-wrap: anywhere;
+    max-width: 100%; /* Lebar tombol tidak melebihi wadah. */
+    white-space: normal; /* Teks tombol boleh membungkus ke baris baru. */
+    overflow-wrap: anywhere; /* Membantu membungkus teks yang sangat panjang. */
 }
 
-
+/* Mengatur label pada formulir. */
 label {
-    max-width: 100%;
-    overflow-wrap: anywhere;
+    max-width: 100%; /* Label tidak melebihi lebar wadah. */
+    overflow-wrap: anywhere; /* Teks label panjang boleh berpindah baris. */
 }
 
+/* Membatasi ukuran seluruh formulir. */
 form {
-    min-width: 0;
-    max-width: 100%;
+    min-width: 0; /* Memungkinkan formulir menyusut. */
+    max-width: 100%; /* Formulir tidak melebihi lebar wadahnya. */
 }
 
+/* Membuat gambar lebih responsif. */
 img {
-    max-width: 100%;
-    height: auto;
-    display: block;
+    max-width: 100%; /* Gambar tidak melebihi lebar wadahnya. */
+    height: auto; /* Tinggi mengikuti rasio gambar agar tidak gepeng. */
+    display: block; /* Menghilangkan celah baris yang biasanya ada pada gambar inline. */
 }
 
-
+/* Menjadikan .card-wrap sebagai wadah container query.
+   Ukuran yang diperiksa oleh container query adalah lebar wadah ini. */
 .card-wrap {
     container-type: inline-size;
-    
 }
 
-
-
+/* Aturan ini berlaku jika lebar container .card-wrap minimal 30rem
+   (480px jika ukuran dasar font adalah 16px).
+   Padding kartu berubah menjadi 1.5rem. */
 @container (min-width: 30rem) {
     .card {
         padding: 1.5rem;
     }
 }
 
+/* Memeriksa preferensi pengguna yang memilih pengurangan gerakan.
+   Ini membantu pengguna yang sensitif terhadap animasi. */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important; /* Meminimalkan durasi animasi. */
+        animation-iteration-count: 1 !important; /* Membatasi animasi menjadi satu pengulangan. */
+        transition-duration: 0.01ms !important; /* Meminimalkan durasi transisi. */
+        scroll-behavior: auto !important; /* Menghindari scroll yang bergerak secara halus. */
     }
 }

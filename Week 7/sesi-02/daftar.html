@@ -1,98 +1,192 @@
 
 <!doctype html>
+<!-- Menyatakan bahwa dokumen menggunakan HTML5. -->
+
 <html lang="id">
+<!-- Menentukan Bahasa Indonesia sebagai bahasa utama halaman. -->
 
 <head>
+    <!-- Berisi metadata dan pengaturan halaman web. -->
+
     <meta charset="UTF-8">
+    <!-- Mendukung karakter khusus dan berbagai simbol teks. -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Membuat tampilan menyesuaikan lebar layar perangkat,
+         termasuk komputer, tablet, dan HP. -->
 
     <title>Pendaftaran Kegiatan</title>
+    <!-- Judul yang muncul pada tab browser. -->
 
     <link rel="stylesheet" href="css/style.css">
+    <!-- Menghubungkan HTML dengan file CSS di folder css. -->
 </head>
 
 <body>
+    <!-- Semua konten yang terlihat pada halaman berada di dalam body. -->
 
     <!-- Bagian judul dan navigasi -->
     <header>
+        <!-- Header merupakan bagian kepala halaman. -->
+
         <h1>Pendaftaran Kegiatan</h1>
+        <!-- Judul utama halaman. -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav berisi tautan untuk berpindah halaman.
+                 aria-label memberi nama navigasi untuk teknologi bantu. -->
+
             <a href="index.html">Beranda</a>
+            <!-- Membuka halaman index.html. -->
+
             <a href="kegiatan.html">Kegiatan</a>
+            <!-- Membuka halaman kegiatan.html. -->
+
             <a href="daftar.html" aria-current="page">Daftar</a>
+            <!-- Membuka halaman daftar.html.
+                 aria-current="page" menandai bahwa ini halaman yang sedang aktif. -->
         </nav>
     </header>
 
     <!-- Bagian utama pendaftaran -->
     <main>
+        <!-- main menampung konten utama halaman. -->
 
         <!-- Kotak informasi pendaftaran -->
         <section class="intro-pendaftaran">
+            <!-- section mengelompokkan informasi pembuka pendaftaran.
+                 class dapat digunakan untuk mengatur tampilannya melalui CSS. -->
+
             <h2>Pendaftaran Kegiatan</h2>
+            <!-- Judul untuk bagian informasi pendaftaran. -->
 
             <p>
                 Kolom bertanda wajib harus diisi. Pastikan informasi
                 yang dimasukkan sesuai dengan ketentuan dari formulir
                 dan periksa kembali sebelum dikirim.
             </p>
+            <!-- Memberikan petunjuk kepada pengguna sebelum mengisi formulir. -->
         </section>
 
         <!-- Kotak formulir pendaftaran -->
         <form class="card" action="#" method="get">
+            <!-- form membuat formulir untuk mengumpulkan data pengguna.
+                 class="card" menghubungkan formulir dengan aturan CSS .card.
+                 action="#" berarti tujuan pengiriman belum ditentukan ke server.
+                 method="get" mengirim data melalui parameter URL. -->
 
             <label for="nama">Nama lengkap (wajib)</label>
+            <!-- Label untuk kolom nama.
+                 for="nama" terhubung dengan input yang memiliki id="nama". -->
+
             <input id="nama" name="nama" type="text"
                 autocomplete="name" required>
+            <!-- Kolom untuk memasukkan nama.
+                 id menjadi identitas elemen.
+                 name adalah nama data yang dikirim.
+                 type="text" menerima teks.
+                 autocomplete="name" membantu browser mengisi nama otomatis.
+                 required membuat kolom wajib diisi. -->
 
             <label for="email">Email (wajib)</label>
+            <!-- Label untuk kolom email. -->
+
             <input id="email" name="email" type="email"
                 autocomplete="email" required>
+            <!-- type="email" membantu browser memeriksa format email.
+                 autocomplete="email" membantu pengisian otomatis email.
+                 required membuat kolom wajib diisi. -->
 
             <label for="telepon">Nomor Telepon</label>
+            <!-- Label untuk kolom nomor telepon. -->
+
             <input id="telepon" name="telepon" type="tel"
                 autocomplete="tel">
+            <!-- type="tel" digunakan untuk memasukkan nomor telepon.
+                 autocomplete="tel" membantu pengisian otomatis nomor telepon.
+                 Kolom ini opsional karena tidak menggunakan required. -->
 
             <label for="kode">Kode peserta (6 angka, wajib)</label>
+            <!-- Label untuk kode peserta yang harus terdiri dari enam angka. -->
 
             <p id="kode-help">
                 Contoh: 001234. Gunakan tepat enam angka.
             </p>
+            <!-- Petunjuk format kode.
+                 id="kode-help" digunakan untuk menghubungkan petunjuk
+                 dengan input kode melalui aria-describedby. -->
 
             <input id="kode" name="kode" type="text"
                 inputmode="numeric" pattern="[0-9]{6}"
                 aria-describedby="kode-help" required>
+            <!-- type="text" mempertahankan angka nol di awal kode.
+                 inputmode="numeric" menyarankan keyboard angka pada perangkat.
+                 pattern="[0-9]{6}" mewajibkan tepat enam digit angka.
+                 [0-9] berarti angka 0 sampai 9.
+                 {6} berarti jumlah digit harus enam.
+                 aria-describedby menghubungkan input dengan petunjuk format.
+                 required membuat kolom wajib diisi. -->
 
             <label for="prodi">Program studi (wajib)</label>
+            <!-- Label untuk pilihan program studi. -->
 
             <select id="prodi" name="prodi" required>
+                <!-- select membuat daftar pilihan.
+                     required mengharuskan pengguna memilih opsi yang valid. -->
+
                 <option value="">Pilih program studi</option>
+                <!-- Opsi awal sebagai petunjuk.
+                     value kosong membuat opsi ini tidak memenuhi required. -->
+
                 <option value="trpl">D4 TRPL</option>
+                <!-- Pilihan D4 TRPL dengan nilai data trpl. -->
+
                 <option value="ti">D3 Teknologi Informasi</option>
+                <!-- Pilihan D3 Teknologi Informasi dengan nilai data ti. -->
             </select>
 
             <fieldset>
+                <!-- fieldset mengelompokkan pilihan yang saling berkaitan. -->
+
                 <legend>Mode kehadiran (wajib)</legend>
+                <!-- legend memberikan judul kelompok pilihan. -->
 
                 <label for="luring">
                     <input id="luring" name="mode"
                         type="radio" value="luring" required>
                     Luring
                 </label>
+                <!-- Radio untuk memilih kehadiran secara langsung.
+                     name="mode" mengelompokkan radio dengan nama yang sama.
+                     value="luring" adalah nilai yang dikirim jika dipilih.
+                     required mengharuskan satu pilihan pada kelompok ini. -->
 
                 <label for="daring">
                     <input id="daring" name="mode"
                         type="radio" value="daring">
                     Daring
                 </label>
+                <!-- Radio untuk memilih kehadiran secara daring.
+                     Karena name-nya sama dengan radio luring,
+                     pengguna hanya dapat memilih satu di antara keduanya. -->
             </fieldset>
 
             <label for="tiket">Jumlah Tiket</label>
+            <!-- Label untuk jumlah tiket. -->
+
             <input id="tiket" name="tiket" type="number"
                 min="1" max="5" step="1">
+            <!-- type="number" menerima nilai angka.
+                 min="1" menetapkan jumlah minimum satu.
+                 max="5" menetapkan jumlah maksimum lima.
+                 step="1" menetapkan kenaikan satu angka.
+                 Kolom ini opsional karena tidak menggunakan required. -->
 
             <fieldset>
+                <!-- Mengelompokkan pilihan topik yang diminati. -->
+
                 <legend>Topik yang diminati</legend>
+                <!-- Judul kelompok pilihan topik. -->
 
                 <label for="pengembangan-situs-web-1">
                     <input id="pengembangan-situs-web-1"
@@ -100,6 +194,10 @@
                         value="Pengembangan Situs Web 1">
                     Pengembangan Situs Web 1
                 </label>
+                <!-- Checkbox untuk memilih topik Pengembangan Situs Web 1.
+                     Checkbox memungkinkan pengguna memilih beberapa topik.
+                     name="topik" menjadi nama data yang dikirim.
+                     value menentukan nilai jika pilihan dicentang. -->
 
                 <label for="dasar-pemrograman">
                     <input id="dasar-pemrograman"
@@ -107,30 +205,55 @@
                         value="Dasar Pemrograman">
                     Dasar Pemrograman
                 </label>
+                <!-- Checkbox untuk memilih topik Dasar Pemrograman.
+                     Karena menggunakan checkbox, pilihan ini dapat
+                     dipilih bersamaan dengan topik sebelumnya. -->
             </fieldset>
 
             <div class="catatan">
+                <!-- div menjadi wadah untuk mengelompokkan label dan textarea.
+                     class="catatan" dapat diberi gaya melalui CSS. -->
+
                 <label for="catatan">Catatan (opsional)</label>
+                <!-- Label untuk kolom catatan. -->
+
                 <textarea id="catatan" name="catatan"></textarea>
+                <!-- textarea menyediakan kolom untuk menulis teks yang lebih panjang.
+                     id menghubungkan textarea dengan label.
+                     name menjadi nama data yang dikirim.
+                     Kolom ini opsional karena tidak menggunakan required. -->
             </div>
 
             <button type="submit">Daftar</button>
+            <!-- Tombol untuk mengirim formulir.
+                 Browser akan memeriksa validasi HTML terlebih dahulu. -->
 
         </form>
-
     </main>
 
     <script src="js/main.js"></script>
+    <!-- Menghubungkan halaman dengan JavaScript di folder js.
+         File ini dapat digunakan untuk menambahkan interaksi halaman. -->
 
     <aside>
+        <!-- aside berisi informasi tambahan yang berkaitan dengan halaman. -->
+
         <h2>Informasi Tambahan</h2>
+        <!-- Judul informasi tambahan. -->
+
         <p>Pendaftaran anggota dibuka setiap semester.</p>
+        <!-- Informasi mengenai jadwal pendaftaran anggota. -->
     </aside>
 
     <footer id="kontak">
+        <!-- footer merupakan bagian penutup halaman.
+             id="kontak" dapat dijadikan tujuan tautan #kontak. -->
+
         <p>
             Kontak:
             <a href="mailto:multo@example.com">multo@example.com</a>
+            <!-- mailto: membuka aplikasi email untuk mengirim pesan
+                 ke alamat email yang ditentukan. -->
         </p>
     </footer>
 

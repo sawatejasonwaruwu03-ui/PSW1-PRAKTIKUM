@@ -1,85 +1,174 @@
+
 <!doctype html>
+<!-- Menentukan bahwa dokumen menggunakan standar HTML5 -->
+
 <html lang="id">
+<!-- Menentukan bahasa utama halaman web adalah Bahasa Indonesia -->
 
 <head>
+    <!-- Bagian head menyimpan informasi tentang halaman web -->
+
     <meta charset="UTF-8">
+    <!-- Mengatur encoding karakter agar huruf dan simbol tampil dengan benar -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Membuat lebar halaman menyesuaikan ukuran layar perangkat, termasuk HP -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat tentang isi website -->
+
     <title>Beranda | Komunitas Web Mahasiswa</title>
+    <!-- Menentukan judul yang muncul pada tab browser -->
+
     <link rel="stylesheet" href="style.css">
+    <!-- Menghubungkan HTML dengan file CSS bernama style.css -->
 </head>
 
 <body>
+    <!-- Bagian body berisi semua konten yang terlihat di halaman web -->
 
     <header>
+        <!-- Header merupakan bagian kepala halaman website -->
+
         <h1>Komunitas Web Mahasiswa</h1>
+        <!-- h1 digunakan sebagai judul utama halaman -->
+
         <p>Belajar, berbagi, dan membangun situs bersama.</p>
+        <!-- Paragraf yang berisi slogan komunitas -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav digunakan untuk mengelompokkan tautan navigasi.
+                 aria-label membantu pembaca layar mengenali fungsi navigasi -->
+
             <ul class="nav-list">
+                <!-- ul membuat daftar navigasi tanpa nomor -->
+
                 <li><a href="tentang">Tentang</a></li>
+                <!-- li adalah item daftar.
+                     href="tentang" menuju alamat relatif bernama tentang.
+                     Jika ingin menuju bagian tentang di halaman ini, gunakan href="#tentang" -->
+
                 <li><a href="kegiatan.html">Kegiatan</a></li>
+                <!-- Membuka halaman kegiatan.html ketika tautan diklik -->
+
                 <li><a href="kontak.html">Kontak</a></li>
+                <!-- Membuka halaman kontak.html ketika tautan diklik -->
             </ul>
         </nav>
     </header>
 
     <main>
+        <!-- main menampung konten utama halaman website -->
 
         <section id="tentang">
+            <!-- section mengelompokkan konten tentang komunitas.
+                 id="tentang" menjadi identitas unik bagian ini -->
+
             <h2>Tentang Komunitas</h2>
+            <!-- h2 digunakan sebagai judul bagian -->
+
             <p>Komunitas ini membantu mahasiswa belajar web.</p>
+            <!-- Menjelaskan tujuan komunitas -->
         </section>
 
         <section id="kegiatan">
+            <!-- Bagian yang berisi daftar kegiatan mahasiswa -->
+
             <h2>Kegiatan Mahasiswa</h2>
+            <!-- Judul bagian kegiatan -->
 
             <div class="catalog">
+                <!-- div menjadi wadah untuk mengelompokkan seluruh kartu kegiatan.
+                     class="catalog" dapat diatur tampilannya melalui CSS -->
 
                 <article class="card">
+                    <!-- article digunakan untuk konten kegiatan yang berdiri sendiri.
+                         class="card" menandai elemen ini sebagai kartu -->
+
                     <h2>Lokakarya HTML untuk meningkatkan Kemampuan untuk membuat dan Mengembangkan Website</h2>
+                    <!-- Judul kegiatan lokakarya HTML -->
+
                     <p>Belajar struktur dasar HTML untuk membuat dan mengembangkan website.</p>
+                    <!-- Penjelasan tentang materi lokakarya HTML -->
+
                     <a href="#kontak">Lihat Detail</a>
+                    <!-- Mengarahkan pengguna ke elemen yang memiliki id="kontak" -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu kedua untuk kegiatan diskusi CSS -->
+
                     <h2>Diskusi CSS</h2>
+                    <!-- Judul kegiatan diskusi CSS -->
+
                     <p>Belajar mengatur tampilan website menggunakan CSS bersama dengan teman supaya lebih memahami konsep desain web.</p>
+                    <!-- Menjelaskan tujuan kegiatan diskusi CSS -->
+
                     <a href="#kontak">Lihat Detail</a>
+                    <!-- Tautan menuju bagian kontak pada halaman ini -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu ketiga untuk kegiatan audit web -->
+
                     <h2>Audit Web</h2>
+                    <!-- Judul kegiatan audit web -->
+
                     <p>Menguji kualitas, tampilan, dan aksesibilitas website.</p>
+                    <!-- Menjelaskan kegiatan pemeriksaan kualitas website -->
+
                     <a href="#kontak">Lihat Detail</a>
+                    <!-- Mengarahkan pengguna ke bagian kontak -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu keempat untuk proyek kolaboratif -->
+
                     <h2>Proyek Kolaboratif</h2>
+                    <!-- Judul kegiatan proyek bersama -->
+
                     <p>Membangun situs bersama melalui kerja sama tim.</p>
+                    <!-- Menjelaskan kegiatan pembuatan website secara berkelompok -->
+
                     <a href="#kontak">Lihat Detail</a>
+                    <!-- Mengarahkan pengguna ke bagian kontak -->
                 </article>
 
                 <article class="card">
+                    <!-- Kartu kelima untuk kegiatan Tim Sukses -->
+
                     <h2>Tim Sukses</h2>
+                    <!-- Judul kegiatan Tim Sukses -->
+
                     <p>Membangun tim yang solid dan sukses dalam proyek web.</p>
+                    <!-- Menjelaskan tujuan kegiatan membangun kerja sama tim -->
+
                     <a href="#kontak">Lihat Detail</a>
+                    <!-- Mengarahkan pengguna ke bagian kontak -->
                 </article>
 
             </div>
         </section>
-
     </main>
 
     <aside>
+        <!-- aside berisi informasi tambahan yang berkaitan dengan konten utama -->
+
         <h2>Informasi Tambahan</h2>
+        <!-- Judul bagian informasi tambahan -->
+
         <p>Pendaftaran anggota dibuka setiap semester.</p>
+        <!-- Memberikan informasi mengenai waktu pendaftaran anggota -->
     </aside>
 
     <footer id="kontak">
+        <!-- footer merupakan bagian bawah halaman.
+             id="kontak" membuat bagian ini dapat dituju melalui tautan #kontak -->
+
         <p>Kontak: <a href="mailto:kegiatan@example.com">kegiatan@example.com</a></p>
+        <!-- mailto: membuat tautan email yang dapat membuka aplikasi email pengguna -->
     </footer>
 
 </body>
-
 </html>
+<!-- Menutup seluruh dokumen HTML -->

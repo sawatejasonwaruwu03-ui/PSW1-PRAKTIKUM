@@ -1,70 +1,131 @@
+
 <!DOCTYPE html>
+<!-- Menyatakan bahwa dokumen menggunakan HTML5. -->
+
 <html lang="id">
+<!-- Menentukan Bahasa Indonesia sebagai bahasa utama halaman. -->
+
 <head>
+    <!-- Bagian head berisi informasi tentang halaman web. -->
+
     <meta charset="UTF-8">
+    <!-- Mendukung karakter khusus dan simbol dalam teks. -->
+
     <meta name="description" content="Profil dan program Komunitas Web Mahasiswa.">
+    <!-- Memberikan deskripsi singkat halaman untuk mesin pencari. -->
+
     <title>Beranda | Komunitas Web Mahasiswa</title>
-        <link rel="stylesheet" href="css/style.css">
+    <!-- Menentukan judul yang muncul pada tab browser.
+         Catatan: karena ini halaman kegiatan, judul dapat diubah
+         menjadi "Kegiatan | Komunitas Web Mahasiswa". -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Menghubungkan HTML dengan file CSS di folder css.
+         CSS digunakan untuk mengatur warna, ukuran, jarak, dan tata letak. -->
 </head>
 
 <body>
+    <!-- Semua konten yang terlihat pada halaman berada di dalam body. -->
+
     <header>
+        <!-- Header merupakan bagian kepala halaman. -->
+
         <h1>Kegiatan Komunitas</h1>
+        <!-- Judul utama halaman. -->
 
         <nav aria-label="Navigasi utama">
+            <!-- nav berisi tautan untuk berpindah halaman.
+                 aria-label memberi nama navigasi bagi teknologi bantu. -->
+
             <a href="index.html">Beranda</a>
+            <!-- Membuka halaman index.html. -->
+
             <a href="kegiatan.html" aria-current="page">Kegiatan</a>
+            <!-- Membuka halaman kegiatan.html.
+                 aria-current="page" menandai halaman yang sedang aktif. -->
+
             <a href="daftar.html">Daftar</a>
+            <!-- Membuka halaman daftar.html. -->
         </nav>
     </header>
 
     <main>
+        <!-- main berisi konten utama halaman kegiatan. -->
+
         <h2 id="jadwal">Jadwal Kegiatan</h2>
-        
+        <!-- Judul bagian jadwal.
+             id="jadwal" dapat digunakan sebagai tujuan tautan #jadwal. -->
 
         <table>
+            <!-- table digunakan untuk menampilkan data dalam bentuk tabel. -->
+
             <caption>Jadwal Kegiatan September 2026</caption>
+            <!-- caption memberikan judul atau keterangan tabel. -->
 
             <thead>
+                <!-- thead menampung baris judul kolom tabel. -->
+
                 <tr>
+                    <!-- tr membuat satu baris tabel. -->
+
                     <th scope="col">Tanggal</th>
+                    <!-- th membuat sel judul kolom.
+                         scope="col" menyatakan bahwa judul ini berlaku untuk kolom. -->
+
                     <th scope="col">Kegiatan</th>
+                    <!-- Judul kolom yang berisi nama kegiatan. -->
+
                     <th scope="col">Tempat</th>
+                    <!-- Judul kolom yang berisi lokasi kegiatan. -->
                 </tr>
             </thead>
 
             <tbody>
+                <!-- tbody menampung baris-baris data tabel. -->
+
                 <tr>
                     <td>18 September 2026</td>
+                    <!-- td adalah sel data tanggal kegiatan. -->
+
                     <td>Lokakarya HTML</td>
+                    <!-- Nama kegiatan pertama. -->
+
                     <td>Laboratorium</td>
+                    <!-- Tempat kegiatan pertama. -->
                 </tr>
 
                 <tr>
                     <td>17 September 2026</td>
                     <td>Latihan Arak-arakan</td>
                     <td>Lapangan Napitupulu</td>
+                    <!-- Data kegiatan kedua: tanggal, nama, dan tempat. -->
                 </tr>
 
                 <tr>
                     <td>18 September 2026</td>
                     <td>Gladi Kotor Inagurasi</td>
                     <td>Gedung Serba Guna</td>
+                    <!-- Data kegiatan ketiga. -->
                 </tr>
 
                 <tr>
                     <td>19 September 2026</td>
                     <td>Latihan Nyanyi</td>
                     <td>Asrama Louis Pasteur</td>
+                    <!-- Data kegiatan keempat. -->
                 </tr>
 
                 <tr>
                     <td>20 September 2026</td>
                     <td>Ibadah</td>
                     <td>Auditorium</td>
+                    <!-- Data kegiatan kelima. -->
                 </tr>
             </tbody>
         </table>
     </main>
+    <!-- Penutup bagian konten utama. -->
+
 </body>
 </html>
+<!-- Penutup dokumen HTML. -->

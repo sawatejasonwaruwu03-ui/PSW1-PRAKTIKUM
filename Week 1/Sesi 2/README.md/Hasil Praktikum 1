@@ -16,3 +16,9 @@
 HTML dimana kita bisa membuat struktur website sesuai yang kita inginkan bisa menggabungkan fungsi dari css,dan java script.
 CSS tempat kita mengatur desain website yang kita miliki supaya menarik dan rapi.
 Java Script kita bisa membuat website kita melakukan interaktif/tindakan sesuatu,seperti klik disini.
+
+<footer> digunakan untuk bagian penutup halaman atau bagian tertentu.
+<p> menampilkan keterangan di bagian bawah halaman.
+</footer> menutup footer.
+</body> menutup seluruh konten halaman.
+</html> menandai akhir dokumen HTML.

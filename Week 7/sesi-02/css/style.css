@@ -1,363 +1,387 @@
 
+/* Pengaturan variabel warna, jarak, dan ukuran dasar website */
 :root {
-    --brand: #175cd3;
-    --space: 1rem;
-    --surface: #ffffff;
-    --ink: #243244;
-    --border: #d9e2ef;
-    --background: #f3f6fb;
-    font-size: 16px;
+    --brand: #175cd3;       /* Warna utama website */
+    --space: 1rem;          /* Jarak standar, biasanya setara 16px */
+    --surface: #ffffff;     /* Warna putih untuk latar kotak */
+    --ink: #243244;         /* Warna teks utama */
+    --border: #d9e2ef;      /* Warna garis tepi */
+    --background: #f3f6fb;  /* Warna latar belakang halaman */
+    font-size: 16px;        /* Ukuran font dasar halaman */
 }
 
-/* Pengaturan dasar */
+/* Pengaturan dasar untuk semua elemen HTML */
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+    box-sizing: border-box; /* Padding dan border dihitung dalam ukuran elemen */
 }
 
+/* Pengaturan seluruh halaman website */
 body {
-    margin: 0;
-    padding: 20px;
-    font-family: Arial, sans-serif;
-    color: var(--ink);
-    background-color: var(--background);
-    line-height: 1.6;
+    margin: 0; /* Menghilangkan margin bawaan browser */
+    padding: 20px; /* Memberikan jarak isi halaman dari tepi */
+    font-family: Arial, sans-serif; /* Menggunakan jenis huruf Arial */
+    color: var(--ink); /* Menggunakan warna teks dari variabel */
+    background-color: var(--background); /* Memberikan warna latar halaman */
+    line-height: 1.6; /* Mengatur jarak antarbaris teks */
 }
 
-/* Header: judul dan navigasi */
+/* Header: bagian atas yang berisi judul dan navigasi */
 header {
-    width: 100%;
-    max-width: 1500px;
-    margin: 6px auto 0;
-    padding: 36px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    width: 100%; /* Lebar header mengikuti ruang yang tersedia */
+    max-width: 1500px; /* Lebar maksimum header adalah 1500px */
+    margin: 6px auto 0; /* Memberi jarak atas 6px dan memusatkan header */
+    padding: 36px; /* Memberi ruang di dalam header */
+    background-color: var(--surface); /* Menggunakan latar putih */
+    border: 1px solid var(--border); /* Memberikan garis tepi tipis */
+    border-radius: 18px; /* Membuat sudut header melengkung */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); /* Memberikan bayangan lembut */
 }
 
+/* Pengaturan judul utama di dalam header */
 header h1 {
-    margin: 16px 0 30px;
-    font-size: 2rem;
-    line-height: 1.2;
-    overflow-wrap: anywhere;
+    margin: 16px 0 30px; /* Mengatur jarak atas, kanan-kiri, dan bawah */
+    font-size: 2rem; /* Ukuran judul dua kali ukuran font dasar */
+    line-height: 1.2; /* Mengatur jarak antarbaris judul */
+    overflow-wrap: anywhere; /* Memungkinkan teks panjang berpindah baris */
 }
 
+/* Pengaturan semua judul tingkat kedua */
 h2 {
-    margin-bottom: 12px;
-    color: #173b68;
+    margin-bottom: 12px; /* Memberi jarak di bawah judul */
+    color: #173b68; /* Menggunakan warna biru gelap */
 }
 
+/* Pengaturan paragraf */
 p {
-    max-width: 65ch;
+    max-width: 65ch; /* Membatasi lebar teks agar nyaman dibaca */
 }
 
 /* Navigasi di dalam header */
 header nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    width: 100%;
-    margin: 0;
-    padding: 24px;
-    background-color: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    display: flex; /* Menyusun tautan navigasi menggunakan Flexbox */
+    flex-wrap: wrap; /* Memindahkan tautan ke baris baru jika diperlukan */
+    gap: 12px; /* Memberi jarak antaritem navigasi */
+    width: 100%; /* Membuat navigasi selebar ruang yang tersedia */
+    margin: 0; /* Menghilangkan margin */
+    padding: 24px; /* Memberi ruang di dalam kotak navigasi */
+    background-color: #ffffff; /* Memberikan latar putih */
+    border: 1px solid var(--border); /* Memberikan garis tepi */
+    border-radius: 12px; /* Membuat sudut kotak melengkung */
 }
 
+/* Daftar navigasi jika menggunakan elemen ul dengan class nav-list */
 .nav-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+    display: flex; /* Menyusun item navigasi secara fleksibel */
+    flex-wrap: wrap; /* Memungkinkan item turun ke baris berikutnya */
+    gap: 12px; /* Memberikan jarak antaritem */
+    margin: 0; /* Menghilangkan margin bawaan */
+    padding: 0; /* Menghilangkan padding bawaan */
+    list-style: none; /* Menghilangkan tanda bullet pada daftar */
 }
 
+/* Pengaturan setiap item dalam daftar navigasi */
 .nav-list li {
-    min-width: 0;
-    max-width: 100%;
+    min-width: 0; /* Mengizinkan item mengecil sesuai ruang */
+    max-width: 100%; /* Mencegah item melebihi lebar wadah */
 }
 
+/* Pengaturan tautan navigasi */
 header nav a {
-    display: inline-block;
-    max-width: 100%;
-    padding: 12px 24px;
-    border: 1px solid #2458a6;
-    border-radius: 8px;
-    color: #2458a6;
-    background-color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-    overflow-wrap: anywhere;
-    transition: background-color 0.3s, color 0.3s;
+    display: inline-block; /* Memungkinkan padding dan ukuran diterapkan */
+    max-width: 100%; /* Membatasi lebar tautan */
+    padding: 12px 24px; /* Memberikan ruang di dalam tautan */
+    border: 1px solid #2458a6; /* Memberikan garis tepi biru */
+    border-radius: 8px; /* Membuat sudut tautan melengkung */
+    color: #2458a6; /* Warna teks tautan */
+    background-color: #ffffff; /* Warna latar tautan */
+    text-decoration: none; /* Menghilangkan garis bawah tautan */
+    font-weight: bold; /* Membuat teks menjadi tebal */
+    overflow-wrap: anywhere; /* Memecah teks panjang jika diperlukan */
+    transition: background-color 0.3s, color 0.3s; /* Memperhalus perubahan warna */
 }
 
+/* Efek ketika kursor diarahkan ke tautan navigasi */
 header nav a:hover {
-    color: #ffffff;
-    background-color: var(--brand);
+    color: #ffffff; /* Mengubah teks menjadi putih */
+    background-color: var(--brand); /* Mengubah latar ke warna utama */
 }
 
-/* Halaman utama: kotak terpisah dari header */
+/* Bagian utama halaman yang berisi konten */
 main {
-    width: 100%;
-    max-width: 1500px;
-    margin: 45px auto 30px;
-    padding: 36px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    width: 100%; /* Lebar mengikuti ruang yang tersedia */
+    max-width: 1500px; /* Membatasi lebar maksimum konten */
+    margin: 45px auto 30px; /* Jarak atas 45px, tengah otomatis, bawah 30px */
+    padding: 36px; /* Memberi ruang di dalam konten utama */
+    background-color: var(--surface); /* Memberikan latar putih */
+    border: 1px solid var(--border); /* Memberikan garis tepi */
+    border-radius: 18px; /* Membuat sudut melengkung */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); /* Memberikan bayangan lembut */
 }
 
+/* Pengaturan paragraf di dalam bagian main */
 main p {
-    line-height: 1.6;
+    line-height: 1.6; /* Membuat teks lebih mudah dibaca */
 }
 
-/* Katalog */
+/* Katalog: wadah yang menyusun kumpulan kartu kegiatan */
 .catalog {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+    display: grid; /* Menggunakan CSS Grid untuk menyusun kartu */
+    grid-template-columns: minmax(0, 1fr); /* Awalnya satu kolom */
+    gap: 1rem; /* Memberikan jarak antar-kartu */
 }
 
+/* Tampilan setiap kartu kegiatan */
 .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    min-width: 0;
-    padding: var(--space);
-    background-color: var(--surface);
-    border: 2px solid #082648;
-    border-radius: 8px;
+    display: flex; /* Menggunakan Flexbox di dalam kartu */
+    flex-direction: column; /* Menyusun isi kartu secara vertikal */
+    gap: 0.5rem; /* Memberikan jarak antarisi kartu */
+    min-width: 0; /* Mencegah isi memaksa kartu melebar */
+    padding: var(--space); /* Memberikan ruang berdasarkan variabel jarak */
+    background-color: var(--surface); /* Memberikan latar putih */
+    border: 2px solid #082648; /* Memberikan garis tepi biru gelap */
+    border-radius: 8px; /* Membuat sudut kartu melengkung */
 }
 
+/* Menghilangkan margin bawaan judul dan paragraf di dalam kartu */
 .card h2,
 .card p {
     margin: 0;
 }
 
+/* Mencegah judul h2 di dalam kartu meluber saat teksnya panjang */
 .card h2 {
     overflow-wrap: anywhere;
 }
 
+/* Mengatur warna paragraf di dalam kartu */
 .card p {
-    color: #333333;
+    color: #333333; /* Menggunakan warna abu-abu gelap */
 }
 
+/* Mengatur tautan di dalam kartu */
 .card a {
-    align-self: flex-start;
-    overflow-wrap: anywhere;
+    align-self: flex-start; /* Membuat tautan berada di sisi awal kartu */
+    overflow-wrap: anywhere; /* Mencegah tautan panjang meluber */
 }
 
+/* Pengaturan teks pemberitahuan */
 .notice {
-    color: var(--brand);
+    color: var(--brand); /* Menggunakan warna utama website */
 }
 
-/* Gambar */
+/* Pengaturan gambar agar menyesuaikan ukuran wadah */
 img {
-    display: block;
-    max-width: 100%;
-    height: auto;
+    display: block; /* Menghilangkan ruang kosong bawaan gambar inline */
+    max-width: 100%; /* Mencegah gambar melebihi lebar wadah */
+    height: auto; /* Menjaga perbandingan ukuran gambar */
 }
 
-/* Informasi pendaftaran */
+/* Kotak informasi sebelum formulir pendaftaran */
 .intro-pendaftaran {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto 24px;
-    padding: 28px 36px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    width: 100%; /* Lebar mengikuti wadah */
+    max-width: 1200px; /* Membatasi lebar maksimum */
+    margin: 0 auto 24px; /* Memusatkan kotak dan memberi jarak bawah */
+    padding: 28px 36px; /* Memberi ruang di dalam kotak */
+    background-color: var(--surface); /* Memberikan latar putih */
+    border: 1px solid var(--border); /* Memberikan garis tepi */
+    border-radius: 18px; /* Membuat sudut kotak melengkung */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); /* Memberikan bayangan lembut */
 }
 
+/* Judul di dalam informasi pendaftaran */
 .intro-pendaftaran h2 {
-    margin: 0 0 16px;
-    color: #173b68;
-    font-size: 26px;
+    margin: 0 0 16px; /* Mengatur jarak bawah judul */
+    color: #173b68; /* Menggunakan warna biru gelap */
+    font-size: 26px; /* Mengatur ukuran judul */
 }
 
+/* Paragraf di dalam informasi pendaftaran */
 .intro-pendaftaran p {
-    margin: 0;
-    color: #52647a;
-    font-size: 15px;
-    line-height: 1.7;
+    margin: 0; /* Menghilangkan margin bawaan */
+    color: #52647a; /* Menggunakan warna teks abu-abu kebiruan */
+    font-size: 15px; /* Mengatur ukuran teks */
+    line-height: 1.7; /* Memberikan jarak antarbaris */
 }
 
-/* Formulir pendaftaran */
+/* Kotak formulir pendaftaran */
 form {
-    width: 100%;
-    max-width: 1200px;
-    min-width: 0;
-    margin: 0 auto 30px;
-    padding: 28px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    width: 100%; /* Formulir menggunakan lebar wadah */
+    max-width: 1200px; /* Membatasi lebar maksimum formulir */
+    min-width: 0; /* Mengizinkan formulir mengecil */
+    margin: 0 auto 30px; /* Memusatkan formulir dan memberi jarak bawah */
+    padding: 28px; /* Memberikan ruang di dalam formulir */
+    background-color: var(--surface); /* Memberikan latar putih */
+    border: 1px solid var(--border); /* Memberikan garis tepi */
+    border-radius: 18px; /* Membuat sudut melengkung */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06); /* Memberikan bayangan */
 }
 
-/* Label formulir */
+/* Label atau keterangan setiap kolom formulir */
 form label {
-    display: block;
-    max-width: 100%;
-    margin-bottom: 8px;
-    color: var(--ink);
-    font-weight: 600;
-    overflow-wrap: anywhere;
+    display: block; /* Menempatkan label pada baris tersendiri */
+    max-width: 100%; /* Mencegah label melebihi wadah */
+    margin-bottom: 8px; /* Memberi jarak di bawah label */
+    color: var(--ink); /* Menggunakan warna teks utama */
+    font-weight: 600; /* Membuat label agak tebal */
+    overflow-wrap: anywhere; /* Memecah teks panjang jika diperlukan */
 }
 
-/* Kolom input */
+/* Pengaturan kolom input, pilihan select, dan textarea */
 form input:not([type="radio"]):not([type="checkbox"]),
 form select,
 form textarea {
-    display: block;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    margin-top: 6px;
-    margin-bottom: 18px;
-    padding: 11px 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    background-color: #ffffff;
-    color: var(--ink);
-    font: inherit;
+    display: block; /* Menempatkan kolom pada baris tersendiri */
+    width: 100%; /* Membuat kolom memenuhi lebar formulir */
+    min-width: 0; /* Mengizinkan kolom mengecil */
+    max-width: 100%; /* Mencegah kolom melampaui formulir */
+    margin-top: 6px; /* Memberi jarak di atas kolom */
+    margin-bottom: 18px; /* Memberi jarak di bawah kolom */
+    padding: 11px 12px; /* Memberi ruang di dalam kolom */
+    border: 1px solid #cbd5e1; /* Memberikan garis tepi abu-abu */
+    border-radius: 6px; /* Membuat sudut kolom melengkung */
+    background-color: #ffffff; /* Memberikan latar putih */
+    color: var(--ink); /* Mengatur warna teks dalam kolom */
+    font: inherit; /* Mengikuti jenis dan ukuran font dari induknya */
 }
 
-/* Fokus kolom */
+/* Efek saat kolom formulir sedang dipilih atau digunakan */
 form input:focus,
 form select:focus,
 form textarea:focus {
-    outline: none;
-    border-color: #2458a6;
-    box-shadow: 0 0 0 3px rgba(36, 88, 166, 0.12);
+    outline: none; /* Menghilangkan garis fokus bawaan browser */
+    border-color: #2458a6; /* Mengubah warna garis tepi */
+    box-shadow: 0 0 0 3px rgba(36, 88, 166, 0.12); /* Memberi tanda fokus */
 }
 
-/* Radio dan checkbox */
+/* Kotak pengelompokan pilihan radio dan checkbox */
 form fieldset {
-    min-width: 0;
-    margin: 8px 0 20px;
-    padding: 14px 16px;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
+    min-width: 0; /* Mengizinkan kotak mengecil */
+    margin: 8px 0 20px; /* Mengatur jarak luar */
+    padding: 14px 16px; /* Memberikan ruang di dalam kotak */
+    border: 1px solid #cbd5e1; /* Memberikan garis tepi */
+    border-radius: 6px; /* Membuat sudut kotak melengkung */
 }
 
+/* Label pilihan radio dan checkbox */
 form fieldset label {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin: 8px 16px 0 0;
-    font-weight: normal;
+    display: inline-flex; /* Menyusun teks dan pilihan dalam satu baris */
+    align-items: center; /* Menyejajarkan pilihan dan teks secara vertikal */
+    gap: 6px; /* Memberikan jarak antara pilihan dan teks */
+    margin: 8px 16px 0 0; /* Mengatur jarak antarpilihan */
+    font-weight: normal; /* Menggunakan ketebalan teks normal */
 }
 
+/* Mengatur warna pilihan radio dan checkbox */
 form input[type="radio"],
 form input[type="checkbox"] {
-    accent-color: #2458a6;
+    accent-color: #2458a6; /* Mengubah warna pilihan menjadi biru */
 }
 
-/* Tombol */
+/* Pengaturan tombol dan tombol kirim/reset pada formulir */
 button,
 form input[type="submit"],
 form input[type="reset"] {
-    max-width: 100%;
-    padding: 11px 20px;
-    border: 1px solid #2458a6;
-    border-radius: 6px;
-    background-color: #2458a6;
-    color: #ffffff;
-    font: inherit;
-    font-weight: bold;
-    cursor: pointer;
-    white-space: normal;
-    overflow-wrap: anywhere;
+    max-width: 100%; /* Mencegah tombol melebihi wadah */
+    padding: 11px 20px; /* Memberikan ruang di dalam tombol */
+    border: 1px solid #2458a6; /* Memberikan garis tepi biru */
+    border-radius: 6px; /* Membuat sudut tombol melengkung */
+    background-color: #2458a6; /* Memberikan latar biru */
+    color: #ffffff; /* Membuat teks berwarna putih */
+    font: inherit; /* Mengikuti jenis dan ukuran font induk */
+    font-weight: bold; /* Membuat teks tombol tebal */
+    cursor: pointer; /* Mengubah kursor menjadi bentuk tangan */
+    white-space: normal; /* Mengizinkan teks tombol berpindah baris */
+    overflow-wrap: anywhere; /* Memecah teks tombol yang panjang */
 }
 
+/* Efek ketika kursor diarahkan ke tombol */
 button:hover,
 form input[type="submit"]:hover,
 form input[type="reset"]:hover {
-    background-color: #173b68;
+    background-color: #173b68; /* Mengubah latar tombol menjadi biru gelap */
 }
 
+/* Tanda fokus untuk tombol dan kolom formulir */
 button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid var(--brand);
-    outline-offset: 3px;
+    outline: 3px solid var(--brand); /* Menampilkan garis fokus yang jelas */
+    outline-offset: 3px; /* Memberi jarak antara garis fokus dan elemen */
 }
 
-/* Tabel */
+/* Pengaturan tabel, misalnya tabel jadwal kegiatan */
 table {
-    width: 100%;
-    border-collapse: collapse;
+    width: 100%; /* Membuat tabel memenuhi lebar wadah */
+    border-collapse: collapse; /* Menggabungkan garis antarsel tabel */
 }
 
+/* Pengaturan sel judul (th) dan sel data (td) pada tabel */
 th,
 td {
-    padding: 12px;
-    text-align: left;
-    border-bottom: 1px solid #ddd;
+    padding: 12px; /* Memberikan ruang di dalam setiap sel */
+    text-align: left; /* Meratakan teks ke kiri */
+    border-bottom: 1px solid #ddd; /* Memberikan garis di bawah sel */
 }
 
-/* Tablet dan layar lebih lebar */
+/* Tablet dan layar yang lebarnya minimal 48rem (biasanya 768px) */
 @media (min-width: 48rem) {
     .catalog {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        /* Menampilkan katalog dalam dua kolom pada layar lebih lebar */
     }
 }
 
-/* Tampilan HP */
+/* Penyesuaian tampilan untuk HP dengan lebar layar maksimal 600px */
 @media (max-width: 600px) {
     body {
-        padding: 10px;
+        padding: 10px; /* Mengurangi jarak tepi halaman */
     }
 
     header {
-        padding: 20px;
+        padding: 20px; /* Mengurangi ruang di dalam header */
     }
 
     header h1 {
-        font-size: 1.6rem;
-        margin-bottom: 24px;
+        font-size: 1.6rem; /* Mengecilkan ukuran judul */
+        margin-bottom: 24px; /* Mengurangi jarak bawah judul */
     }
 
     header nav {
-        padding: 14px;
-        gap: 10px;
+        padding: 14px; /* Mengurangi ruang di dalam navigasi */
+        gap: 10px; /* Mengurangi jarak antaritem navigasi */
     }
 
     header nav a {
-        padding: 10px 14px;
+        padding: 10px 14px; /* Membuat tautan lebih ringkas */
     }
 
     main {
-        margin-top: 30px;
-        padding: 20px;
+        margin-top: 30px; /* Mengurangi jarak di atas konten utama */
+        padding: 20px; /* Mengurangi ruang di dalam konten */
     }
 
     .intro-pendaftaran {
-        padding: 18px;
-        margin-bottom: 20px;
+        padding: 18px; /* Mengurangi ruang di kotak informasi */
+        margin-bottom: 20px; /* Mengurangi jarak sebelum formulir */
     }
 
     .intro-pendaftaran h2 {
-        font-size: 22px;
+        font-size: 22px; /* Mengecilkan judul informasi */
     }
 
     form {
-        padding: 18px;
+        padding: 18px; /* Mengurangi ruang di dalam formulir */
     }
 
     table {
-        font-size: 13px;
+        font-size: 13px; /* Mengecilkan teks tabel agar lebih muat */
     }
 
     th,
     td {
-        padding: 8px;
+        padding: 8px; /* Mengurangi ruang dalam sel tabel */
     }
 }
