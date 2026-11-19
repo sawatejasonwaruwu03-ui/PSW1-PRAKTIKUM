@@ -1,0 +1,44 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #243244;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #175cd3;
+}
+
+button {
+    background-color: #175cd3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1249a8;
+}
+
+#pesan {
+    margin-top: 15px;
+}
+
+#daftar {
+    padding-left: 20px;
+}
+
+#daftar li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
