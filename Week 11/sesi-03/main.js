@@ -8,7 +8,6 @@ async function muat() {
   tombol.disabled = true;
   pesan.textContent = "Memuat data...";
 
-  // Membuat controller dan timer
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 5000);
 

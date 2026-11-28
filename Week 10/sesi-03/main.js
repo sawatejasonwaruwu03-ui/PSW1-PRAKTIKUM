@@ -1,10 +1,19 @@
 
 const daftar = document.querySelector("#daftar");
 const pesan = document.querySelector("#pesan");
+
 let peserta = [
     { id: 1, nama: "Rina" },
     { id: 2, nama: "Budi" }
 ];
+
+
+const KEY = "pswi.peserta.v1";
+
+
+function simpan() {
+    localStorage.setItem(KEY, JSON.stringify(peserta));
+}
 
 function render() {
     daftar.replaceChildren();
@@ -28,6 +37,7 @@ function render() {
 }
 
 render();
+
 daftar.addEventListener("click", event => {
     const btn = event.target.closest("button[data-id]");
 
@@ -36,6 +46,8 @@ daftar.addEventListener("click", event => {
     const id = Number(btn.dataset.id);
 
     peserta = peserta.filter(p => p.id !== id);
+
+    simpan(); 
 
     render();
 });
@@ -55,6 +67,8 @@ form.addEventListener("submit", event => {
     }
 
     peserta.push({ id: berikutnya++, nama });
+
+    simpan(); 
 
     render();
     form.reset();
